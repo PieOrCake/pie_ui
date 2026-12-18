@@ -1111,12 +1111,13 @@
    "budget": 0
   },
   {
-   "key": "Puts this layout back the way the bundle looked when it was installed. Your other settings stay as they are.",
-   "display": "Puts this layout back the way the bundle looked when it was installed. Your other settings stay as they are.",
+   "key": "Shows this layout as the bundle looks now, without the changes made to it. Settings outside this layout stay as they are.",
+   "display": "Shows this layout as the bundle looks now, without the changes made to it. Settings outside this layout stay as they are.",
    "context": "",
    "section": "Settings > Layouts",
    "tooltip": true,
-   "budget": 160
+   "budget": 160,
+   "new": true
   },
   {
    "key": "Your changes to this layout will be lost.",
@@ -1207,12 +1208,58 @@
    "budget": 0
   },
   {
-   "key": "Remove this bundle? Layouts made from it keep their settings but lose its pictures.",
-   "display": "Remove this bundle? Layouts made from it keep their settings but lose its pictures.",
+   "key": "Play its sounds",
+   "display": "Play its sounds",
    "context": "",
    "section": "Settings > Layouts",
    "tooltip": false,
-   "budget": 0
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Remove this bundle? This cannot be undone.",
+   "display": "Remove this bundle? This cannot be undone.",
+   "context": "",
+   "section": "Settings > Layouts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Layouts deleted with it:",
+   "display": "Layouts deleted with it:",
+   "context": "",
+   "section": "Settings > Layouts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Layouts kept without its pictures and sounds:",
+   "display": "Layouts kept without its pictures and sounds:",
+   "context": "",
+   "section": "Settings > Layouts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Layouts that keep their positions and use plain skins:",
+   "display": "Layouts that keep their positions and use plain skins:",
+   "context": "",
+   "section": "Settings > Layouts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Layouts that keep its theme as a copy in My Themes:",
+   "display": "Layouts that keep its theme as a copy in My Themes:",
+   "context": "",
+   "section": "Settings > Layouts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "INSTALL A BUNDLE",
@@ -1245,6 +1292,51 @@
    "section": "Settings > Layouts",
    "tooltip": true,
    "budget": 160
+  },
+  {
+   "key": "Download fonts a layout uses",
+   "display": "Download fonts a layout uses",
+   "context": "",
+   "section": "Settings > Layouts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Ask first",
+   "display": "Ask first",
+   "context": "",
+   "section": "Settings > Layouts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Always",
+   "display": "Always",
+   "context": "",
+   "section": "Settings > Layouts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Never",
+   "display": "Never",
+   "context": "",
+   "section": "Settings > Layouts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Some layouts use fonts from the Google Fonts collection on GitHub. Until one is downloaded, the default font is used.",
+   "display": "Some layouts use fonts from the Google Fonts collection on GitHub. Until one is downloaded, the default font is used.",
+   "context": "",
+   "section": "Settings > Layouts",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
   },
   {
    "key": "Installed the skin pack \"%s\".",
@@ -1285,6 +1377,14 @@
    "section": "Settings > Layouts",
    "tooltip": true,
    "budget": 160
+  },
+  {
+   "key": "Delete the layout '%s'? This cannot be undone.",
+   "display": "Delete the layout '%s'? This cannot be undone.",
+   "context": "",
+   "section": "Settings > Layouts",
+   "tooltip": false,
+   "budget": 0
   },
   {
    "key": "ACTIVE LAYOUT",
@@ -1367,12 +1467,13 @@
    "budget": 0
   },
   {
-   "key": "Delete the layout '%s'? This cannot be undone.",
-   "display": "Delete the layout '%s'? This cannot be undone.",
+   "key": "The copy keeps working after the bundle is removed.",
+   "display": "The copy keeps working after the bundle is removed.",
    "context": "",
    "section": "Settings > Layouts",
    "tooltip": false,
-   "budget": 0
+   "budget": 0,
+   "new": true
   },
   {
    "key": "The Native layout cannot be changed.",
@@ -1683,6 +1784,15 @@
    "section": "Settings > Interact Prompt",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "Never in lounges, whose portals belong to the game.",
+   "display": "Never in lounges, whose portals belong to the game.",
+   "context": "",
+   "section": "Settings > Interact Prompt",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
   },
   {
    "key": "Chest protection",
@@ -2472,15 +2582,6 @@
    "new": true
   },
   {
-   "key": "TOOLTIPS",
-   "display": "TOOLTIPS",
-   "context": "",
-   "section": "Layout Designer > Theme",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
    "key": "MY THEMES",
    "display": "MY THEMES",
    "context": "",
@@ -2491,14 +2592,6 @@
   {
    "key": "Fonts",
    "display": "Fonts",
-   "context": "",
-   "section": "Layout Designer > Fonts",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Override default font",
-   "display": "Override default font",
    "context": "",
    "section": "Layout Designer > Fonts",
    "tooltip": false,
@@ -2535,6 +2628,105 @@
    "section": "Layout Designer > Fonts",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "Google Fonts",
+   "display": "Google Fonts",
+   "context": "",
+   "section": "Layout Designer > Fonts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "A .ttf in the fonts folder stays on this computer. A Google font travels with shared layouts and bundles.",
+   "display": "A .ttf in the fonts folder stays on this computer. A Google font travels with shared layouts and bundles.",
+   "context": "",
+   "section": "Layout Designer > Fonts",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Google Fonts...",
+   "display": "Google Fonts...",
+   "context": "",
+   "section": "Layout Designer > Fonts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Font name",
+   "display": "Font name",
+   "context": "",
+   "section": "Layout Designer > Fonts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "The font's name as the Google Fonts collection spells it, for example Tangerine or Great Vibes.",
+   "display": "The font's name as the Google Fonts collection spells it, for example Tangerine or Great Vibes.",
+   "context": "",
+   "section": "Layout Designer > Fonts",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Downloaded.",
+   "display": "Downloaded.",
+   "context": "",
+   "section": "Layout Designer > Fonts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Downloading...",
+   "display": "Downloading...",
+   "context": "",
+   "section": "Layout Designer > Fonts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Could not be downloaded. Check the spelling of the name and the internet connection.",
+   "display": "Could not be downloaded. Check the spelling of the name and the internet connection.",
+   "context": "",
+   "section": "Layout Designer > Fonts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Try Again",
+   "display": "Try Again",
+   "context": "",
+   "section": "Layout Designer > Fonts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Not downloaded yet.",
+   "display": "Not downloaded yet.",
+   "context": "",
+   "section": "Layout Designer > Fonts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Download",
+   "display": "Download",
+   "context": "",
+   "section": "Layout Designer > Fonts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "Size",
@@ -2579,6 +2771,14 @@
   {
    "key": "Size (px)",
    "display": "Size (px)",
+   "context": "",
+   "section": "Layout Designer > Fonts",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Override default font",
+   "display": "Override default font",
    "context": "",
    "section": "Layout Designer > Fonts",
    "tooltip": false,
@@ -2691,6 +2891,33 @@
   {
    "key": "CLOCK",
    "display": "CLOCK",
+   "context": "",
+   "section": "Layout Designer > Fonts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "TOOLTIPS",
+   "display": "TOOLTIPS",
+   "context": "",
+   "section": "Layout Designer > Fonts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Each tooltip uses the font of the element it belongs to, unless one font is set here.",
+   "display": "Each tooltip uses the font of the element it belongs to, unless one font is set here.",
+   "context": "",
+   "section": "Layout Designer > Fonts",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "One font for every tooltip",
+   "display": "One font for every tooltip",
    "context": "",
    "section": "Layout Designer > Fonts",
    "tooltip": false,
@@ -3102,14 +3329,6 @@
    "budget": 0
   },
   {
-   "key": "Across",
-   "display": "Across",
-   "context": "",
-   "section": "Layout Designer > Health & Vitals",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
    "key": "Along",
    "display": "Along",
    "context": "",
@@ -3222,6 +3441,24 @@
    "section": "Layout Designer > Health & Vitals",
    "tooltip": true,
    "budget": 160
+  },
+  {
+   "key": "Each class fills in its own colour, set with the Profession Resource bar.",
+   "display": "Each class fills in its own colour, set with the Profession Resource bar.",
+   "context": "",
+   "section": "Layout Designer > Health & Vitals",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Open Profession Resource Colours",
+   "display": "Open Profession Resource Colours",
+   "context": "",
+   "section": "Layout Designer > Health & Vitals",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "Enable Health & Vitals",
@@ -4351,12 +4588,76 @@
    "budget": 0
   },
   {
-   "key": "EVERY SLOT",
-   "display": "EVERY SLOT",
+   "key": "OWN SLOT CORNERS",
+   "display": "OWN SLOT CORNERS",
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Special action",
+   "display": "Special action",
+   "context": "",
+   "section": "Layout Designer > Hotbars",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Weapon swap",
+   "display": "Weapon swap",
+   "context": "",
+   "section": "Layout Designer > Hotbars",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "SLOT PICTURES",
+   "display": "SLOT PICTURES",
+   "context": "",
+   "section": "Layout Designer > Hotbars",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Every slot",
+   "display": "Every slot",
+   "context": "",
+   "section": "Layout Designer > Hotbars",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Skin for",
+   "display": "Skin for",
+   "context": "",
+   "section": "Layout Designer > Hotbars",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "A picture chosen for one kind of slot is drawn there instead of the one for every slot. Its frame or mask also sets that slot's shape.",
+   "display": "A picture chosen for one kind of slot is drawn there instead of the one for every slot. Its frame or mask also sets that slot's shape.",
+   "context": "",
+   "section": "Layout Designer > Hotbars",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Uses the picture for every slot.",
+   "display": "Uses the picture for every slot.",
+   "context": "",
+   "section": "Layout Designer > Hotbars",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "Slot overlay",
@@ -4463,6 +4764,42 @@
    "budget": 0
   },
   {
+   "key": "Evoker (fire familiar)",
+   "display": "Evoker (fire familiar)",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Evoker (water familiar)",
+   "display": "Evoker (water familiar)",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Evoker (air familiar)",
+   "display": "Evoker (air familiar)",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Evoker (earth familiar)",
+   "display": "Evoker (earth familiar)",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "Preview as",
    "display": "Preview as",
    "context": "",
@@ -4562,6 +4899,51 @@
    "new": true
   },
   {
+   "key": "Two staggered rows",
+   "display": "Two staggered rows",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Pips alternate between two arcs, as the game staggers its initiative row. The radius is the middle between them.",
+   "display": "Pips alternate between two arcs, as the game staggers its initiative row. The radius is the middle between them.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Automatic row gap",
+   "display": "Automatic row gap",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Follows the pip size, as the game's zigzag.",
+   "display": "Follows the pip size, as the game's zigzag.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Row gap",
+   "display": "Row gap",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "Centre picture over the pips",
    "display": "Centre picture over the pips",
    "context": "",
@@ -4652,8 +5034,8 @@
    "new": true
   },
   {
-   "key": "Put PNG or JPG pictures in addons/PieUI/images, then choose one for any part below. Each class and specialization can have its own.",
-   "display": "Put PNG or JPG pictures in addons/PieUI/images, then choose one for any part below. Each class and specialization can have its own.",
+   "key": "Uses the placement for all classes.",
+   "display": "Uses the placement for all classes.",
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
@@ -4661,8 +5043,483 @@
    "new": true
   },
   {
-   "key": "Skin for",
-   "display": "Skin for",
+   "key": "Uses the placement for the whole profession.",
+   "display": "Uses the placement for the whole profession.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Placement",
+   "display": "Placement",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Line",
+   "display": "Line",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Takes the placement chosen for a wider group of classes. With none, the arrows sit in a row above the resource, as the game's do.",
+   "display": "Takes the placement chosen for a wider group of classes. With none, the arrows sit in a row above the resource, as the game's do.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Automatic arrow size",
+   "display": "Automatic arrow size",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Sized from the resource's height, as the game's row.",
+   "display": "Sized from the resource's height, as the game's row.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Arrow size",
+   "display": "Arrow size",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "A share of half the resource's size: 100% reaches from its centre to its edge.",
+   "display": "A share of half the resource's size: 100% reaches from its centre to its edge.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Automatic position",
+   "display": "Automatic position",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "A line is centred just above the resource, an arc on its centre. A turned line usually needs a position of its own.",
+   "display": "A line is centred just above the resource, an arc on its centre. A turned line usually needs a position of its own.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Across",
+   "display": "Across",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "From the resource's centre, as a share of half its size.",
+   "display": "From the resource's centre, as a share of half its size.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "A share of half the resource's size: 100% is the edge of a ring.",
+   "display": "A share of half the resource's size: 100% is the edge of a ring.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Gap position",
+   "display": "Gap position",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Degrees clockwise from straight up. The regeneration arrows run clockwise from it.",
+   "display": "Degrees clockwise from straight up. The regeneration arrows run clockwise from it.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Degrees clockwise. At 0 the regeneration arrows are on the right, at -90 above.",
+   "display": "Degrees clockwise. At 0 the regeneration arrows are on the right, at -90 above.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Gap",
+   "display": "Gap",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "The space between the two sides, as a share of one arrow.",
+   "display": "The space between the two sides, as a share of one arrow.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "From one arrow's centre to the next, as a share of one arrow.",
+   "display": "From one arrow's centre to the next, as a share of one arrow.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Turn arrows to follow the path",
+   "display": "Turn arrows to follow the path",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Hide unlit arrows",
+   "display": "Hide unlit arrows",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Takes the placement chosen for a wider group of classes. With none, the badge sits just right of the resource, as the game's does.",
+   "display": "Takes the placement chosen for a wider group of classes. With none, the badge sits just right of the resource, as the game's does.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Automatic badge size",
+   "display": "Automatic badge size",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Half again the resource's height, as the game's badge.",
+   "display": "Half again the resource's height, as the game's badge.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Badge size",
+   "display": "Badge size",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Just right of the resource, centred on its height.",
+   "display": "Just right of the resource, centred on its height.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "The Native artwork draws its own number. Choose a badge picture or the Pie UI artwork to place it.",
+   "display": "The Native artwork draws its own number. Choose a badge picture or the Pie UI artwork to place it.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Automatic number size",
+   "display": "Automatic number size",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "The number grows and shrinks with the badge.",
+   "display": "The number grows and shrinks with the badge.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "A share of the badge's side.",
+   "display": "A share of the badge's side.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Number across",
+   "display": "Number across",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "From the badge's centre, as a share of its side.",
+   "display": "From the badge's centre, as a share of its side.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Number down",
+   "display": "Number down",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Takes the placement chosen for a wider group of classes. With none, the two attunements share one strip, newest on the left.",
+   "display": "Takes the placement chosen for a wider group of classes. With none, the two attunements share one strip, newest on the left.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Newest attunement",
+   "display": "Newest attunement",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Older attunement",
+   "display": "Older attunement",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Its half of the strip: the newest on the left, the older on the right.",
+   "display": "Its half of the strip: the newest on the left, the older on the right.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "From the resource's centre, as a share of half its shorter side.",
+   "display": "From the resource's centre, as a share of half its shorter side.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Automatic size",
+   "display": "Automatic size",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "As tall as the strip, as wide as half of it.",
+   "display": "As tall as the strip, as wide as half of it.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Its height, as a share of half the resource's shorter side. Its width keeps a half's shape.",
+   "display": "Its height, as a share of half the resource's shorter side. Its width keeps a half's shape.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Opacity",
+   "display": "Opacity",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Takes the placement chosen for a wider group of classes. With none, the markers sit where the game's do.",
+   "display": "Takes the placement chosen for a wider group of classes. With none, the markers sit where the game's do.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Automatic marker size",
+   "display": "Automatic marker size",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Sized from the resource, as the game's markers.",
+   "display": "Sized from the resource, as the game's markers.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "One marker's height, as a share of half the resource's size.",
+   "display": "One marker's height, as a share of half the resource's size.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "A line is centred where the game's markers are, an arc on the resource's centre.",
+   "display": "A line is centred where the game's markers are, an arc on the resource's centre.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Middle position",
+   "display": "Middle position",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Degrees clockwise from straight up. The row runs clockwise through it.",
+   "display": "Degrees clockwise from straight up. The row runs clockwise through it.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Degrees clockwise. At 0 the row runs left to right, at 90 top to bottom.",
+   "display": "Degrees clockwise. At 0 the row runs left to right, at 90 top to bottom.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "The game's spacing for this class.",
+   "display": "The game's spacing for this class.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "From one marker's centre to the next, as a share of one marker's height.",
+   "display": "From one marker's centre to the next, as a share of one marker's height.",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Turn markers to follow the path",
+   "display": "Turn markers to follow the path",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Put PNG or JPG pictures in addons/PieUI/images, then choose one for any part below. Each class and specialization can have its own.",
+   "display": "Put PNG or JPG pictures in addons/PieUI/images, then choose one for any part below. Each class and specialization can have its own.",
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
@@ -4789,6 +5646,15 @@
   {
    "key": "ATTUNEMENTS",
    "display": "ATTUNEMENTS",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Attunements show with the Pie UI artwork, or once an attunement has a picture.",
+   "display": "Attunements show with the Pie UI artwork, or once an attunement has a picture.",
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
@@ -5003,6 +5869,15 @@
    "new": true
   },
   {
+   "key": "Regeneration arrow tip",
+   "display": "Regeneration arrow tip",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "Unlit drain arrow",
    "display": "Unlit drain arrow",
    "context": "",
@@ -5014,6 +5889,24 @@
   {
    "key": "Drain arrow",
    "display": "Drain arrow",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Drain arrow tip",
+   "display": "Drain arrow tip",
+   "context": "",
+   "section": "Layout Designer > Profession Resource",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "A tip picture is drawn in place of the outermost lit arrow, as the game does.",
+   "display": "A tip picture is drawn in place of the outermost lit arrow, as the game does.",
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
@@ -5299,6 +6192,15 @@
    "section": "Layout Designer > Cast Bar",
    "tooltip": true,
    "budget": 160
+  },
+  {
+   "key": "Own slot corners",
+   "display": "Own slot corners",
+   "context": "",
+   "section": "Layout Designer > Cast Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "COLOUR",
@@ -6981,6 +7883,30 @@
    "budget": 0
   },
   {
+   "key": "(Default)",
+   "display": "(Default)",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Sound file",
+   "display": "Sound file",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Test",
+   "display": "Test",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
    "key": "EFFECTS",
    "display": "EFFECTS",
    "context": "",
@@ -7421,12 +8347,262 @@
    "budget": 0
   },
   {
+   "key": "Its corners and slot pictures are set with the hotbars.",
+   "display": "Its corners and slot pictures are set with the hotbars.",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Open Hotbar Appearance",
+   "display": "Open Hotbar Appearance",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "Enable vote kick",
    "display": "Enable vote kick",
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "Applies to every layout, and to the party and squad frames alike.",
+   "display": "Applies to every layout, and to the party and squad frames alike.",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "BLOCKED PLAYERS",
+   "display": "BLOCKED PLAYERS",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Mark blocked players",
+   "display": "Mark blocked players",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Marks a member whose account is on the block list.",
+   "display": "Marks a member whose account is on the block list.",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Move them to the top",
+   "display": "Move them to the top",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Icon",
+   "display": "Icon",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Colour the name",
+   "display": "Colour the name",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Steady",
+   "display": "Steady",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Pulsing",
+   "display": "Pulsing",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Cell fill",
+   "display": "Cell fill",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Pulse for",
+   "display": "Pulse for",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Works only while the border or cell fill pulses.",
+   "display": "Works only while the border or cell fill pulses.",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Counted from when they join, then the pulse holds steady. All the way right keeps it pulsing.",
+   "display": "Counted from when they join, then the pulse holds steady. All the way right keeps it pulsing.",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Colour",
+   "display": "Colour",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "The colour of the marks, the banner and the toast.",
+   "display": "The colour of the marks, the banner and the toast.",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "When one joins",
+   "display": "When one joins",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Shows in the Social Notices pop-up.",
+   "display": "Shows in the Social Notices pop-up.",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Sound",
+   "display": "Sound",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Banner",
+   "display": "Banner",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Large words at the top of the screen for a few seconds.",
+   "display": "Large words at the top of the screen for a few seconds.",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Flash the frames",
+   "display": "Flash the frames",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "The party or squad frames ring for a few seconds.",
+   "display": "The party or squad frames ring for a few seconds.",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "FRIENDS",
+   "display": "FRIENDS",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Friends are the players on the Friends list of the game's Contacts window.",
+   "display": "Friends are the players on the Friends list of the game's Contacts window.",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Flash their cell",
+   "display": "Flash their cell",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Their cell in the party or squad frames rings for a few seconds.",
+   "display": "Their cell in the party or squad frames rings for a few seconds.",
+   "context": "",
+   "section": "Layout Designer > Unit Frames",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
   },
   {
    "key": "These need the Discordant addon, connected to Discord. Members are matched to the voice channel by account name.",
@@ -7627,154 +8803,6 @@
    "section": "Layout Designer > Social",
    "tooltip": true,
    "budget": 160
-  },
-  {
-   "key": "Icon",
-   "display": "Icon",
-   "context": "",
-   "section": "Layout Designer > Social",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Wear another theme's notification icon. The icon brings its own flash colour with it.",
-   "display": "Wear another theme's notification icon. The icon brings its own flash colour with it.",
-   "context": "",
-   "section": "Layout Designer > Social",
-   "tooltip": true,
-   "budget": 160
-  },
-  {
-   "key": "Handle whispers in the Messenger",
-   "display": "Handle whispers in the Messenger",
-   "context": "",
-   "section": "Layout Designer > Social",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
-   "key": "Shows incoming and outgoing whispers in the Messenger instead of the chat window.",
-   "display": "Shows incoming and outgoing whispers in the Messenger instead of the chat window.",
-   "context": "",
-   "section": "Layout Designer > Social",
-   "tooltip": true,
-   "budget": 160,
-   "new": true
-  },
-  {
-   "key": "FLOATING ICON",
-   "display": "FLOATING ICON",
-   "context": "",
-   "section": "Layout Designer > Social",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Click the icon to open the Messenger. It flashes and shows a badge on unread whispers.",
-   "display": "Click the icon to open the Messenger. It flashes and shows a badge on unread whispers.",
-   "context": "",
-   "section": "Layout Designer > Social",
-   "tooltip": true,
-   "budget": 160
-  },
-  {
-   "key": "Floating",
-   "display": "Floating",
-   "context": "",
-   "section": "Layout Designer > Social",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "In chat window",
-   "display": "In chat window",
-   "context": "",
-   "section": "Layout Designer > Social",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "While the chat window cannot show it, the floating icon appears for unread whispers.",
-   "display": "While the chat window cannot show it, the floating icon appears for unread whispers.",
-   "context": "",
-   "section": "Layout Designer > Social",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Tip: unlock the UI (General) to drag the icon into place.",
-   "display": "Tip: unlock the UI (General) to drag the icon into place.",
-   "context": "",
-   "section": "Layout Designer > Social",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Use a different theme's icon",
-   "display": "Use a different theme's icon",
-   "context": "",
-   "section": "Layout Designer > Social",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Play sound on incoming whisper",
-   "display": "Play sound on incoming whisper",
-   "context": "",
-   "section": "Layout Designer > Social",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "(Default)",
-   "display": "(Default)",
-   "context": "",
-   "section": "Layout Designer > Social",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Sound file",
-   "display": "Sound file",
-   "context": "",
-   "section": "Layout Designer > Social",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Test",
-   "display": "Test",
-   "context": "",
-   "section": "Layout Designer > Social",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "HISTORY",
-   "display": "HISTORY",
-   "context": "",
-   "section": "Layout Designer > Social",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Clear Messenger History",
-   "display": "Clear Messenger History",
-   "context": "",
-   "section": "Layout Designer > Social",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
-   "key": "Deletes every Messenger conversation and its saved history. This cannot be undone.",
-   "display": "Deletes every Messenger conversation and its saved history. This cannot be undone.",
-   "context": "",
-   "section": "Layout Designer > Social",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
   },
   {
    "key": "Pill",
@@ -8715,6 +9743,33 @@
    "section": "Layout Designer > Maps",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "mapmeta.bar.background",
+   "display": "mapmeta.bar.background",
+   "context": "",
+   "section": "Layout Designer > Maps",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "mapmeta.bar.fill",
+   "display": "mapmeta.bar.fill",
+   "context": "",
+   "section": "Layout Designer > Maps",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "mapmeta.bar.frame",
+   "display": "mapmeta.bar.frame",
+   "context": "",
+   "section": "Layout Designer > Maps",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "Maps",
@@ -9921,20 +10976,111 @@
    "budget": 0
   },
   {
-   "key": "Panel behind the icons",
-   "display": "Panel behind the icons",
+   "key": "Behind the icons",
+   "display": "Behind the icons",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Panel",
+   "display": "Panel",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Disc",
+   "display": "Disc",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Nothing",
+   "display": "Nothing",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Panel draws the bar's background and button frames, Disc a dark disc behind each icon. Nothing leaves the icons bare on the game world, as the game's own bar.",
+   "display": "Panel draws the bar's background and button frames, Disc a dark disc behind each icon. Nothing leaves the icons bare on the game world, as the game's own bar.",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Icon colour",
+   "display": "Icon colour",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "White",
+   "display": "White",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Custom",
+   "display": "Custom",
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
    "budget": 0
   },
   {
-   "key": "On draws the bar's background, border and button frames. Off gives a floating-icon look, each icon on a dark disc so it stays readable against bright scenery.",
-   "display": "On draws the bar's background, border and button frames. Off gives a floating-icon look, each icon on a dark disc so it stays readable against bright scenery.",
+   "key": "Theme draws the icons in the theme's text colour, White as the game's own bar. An icon picture below keeps its own colours unless it is set to tint.",
+   "display": "Theme draws the icons in the theme's text colour, White as the game's own bar. An icon picture below keeps its own colours unless it is set to tint.",
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": true,
-   "budget": 160
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Custom colour",
+   "display": "Custom colour",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Automatic spacing",
+   "display": "Automatic spacing",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Follows the icon size.",
+   "display": "Follows the icon size.",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
   },
   {
    "key": "Dim until hovered",
@@ -9952,6 +11098,140 @@
    "section": "Layout Designer > Menu Bar",
    "tooltip": true,
    "budget": 160,
+   "new": true
+  },
+  {
+   "key": "ICONS",
+   "display": "ICONS",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "All icons (sprite sheet)",
+   "display": "All icons (sprite sheet)",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Tint with the icon colour",
+   "display": "Tint with the icon colour",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Game Menu",
+   "display": "Game Menu",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Contacts & LFG",
+   "display": "Contacts & LFG",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Hero",
+   "display": "Hero",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Inventory",
+   "display": "Inventory",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Mail",
+   "display": "Mail",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Guild",
+   "display": "Guild",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "World vs World",
+   "display": "World vs World",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Wizard's Vault",
+   "display": "Wizard's Vault",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Hall of Monuments",
+   "display": "Hall of Monuments",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Black Lion Trading Company",
+   "display": "Black Lion Trading Company",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Hover picture",
+   "display": "Hover picture",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Tint with the hover colour",
+   "display": "Tint with the hover colour",
+   "context": "",
+   "section": "Layout Designer > Menu Bar",
+   "tooltip": false,
+   "budget": 0,
    "new": true
   },
   {
@@ -10003,6 +11283,76 @@
    "budget": 160
   },
   {
+   "key": "SIZE",
+   "display": "SIZE",
+   "context": "",
+   "section": "Layout Designer > Conversation",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Fixed width",
+   "display": "Fixed width",
+   "context": "",
+   "section": "Layout Designer > Conversation",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Off, the box is as wide as its font needs. On, it keeps the width below and the words wrap.",
+   "display": "Off, the box is as wide as its font needs. On, it keeps the width below and the words wrap.",
+   "context": "",
+   "section": "Layout Designer > Conversation",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Width",
+   "display": "Width",
+   "context": "",
+   "section": "Layout Designer > Conversation",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "%.0f px|slider unit: pixels. Translate only the 'px'",
+   "display": "%.0f px",
+   "context": "slider unit: pixels. Translate only the 'px'",
+   "section": "Layout Designer > Conversation",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Fixed portrait size",
+   "display": "Fixed portrait size",
+   "context": "",
+   "section": "Layout Designer > Conversation",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Off, the speaker's portrait grows and shrinks with the font.",
+   "display": "Off, the speaker's portrait grows and shrinks with the font.",
+   "context": "",
+   "section": "Layout Designer > Conversation",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Portrait size",
+   "display": "Portrait size",
+   "context": "",
+   "section": "Layout Designer > Conversation",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "PORTRAIT",
    "display": "PORTRAIT",
    "context": "",
@@ -10033,6 +11383,24 @@
    "section": "Layout Designer > Conversation",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "Reach past the portrait",
+   "display": "Reach past the portrait",
+   "context": "",
+   "section": "Layout Designer > Conversation",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Lets the frame picture spread past the portrait's edge. A ring with a thick rim usually needs some.",
+   "display": "Lets the frame picture spread past the portrait's edge. A ring with a thick rim usually needs some.",
+   "context": "",
+   "section": "Layout Designer > Conversation",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
   },
   {
    "key": "Portrait mask",
@@ -10667,12 +12035,13 @@
    "budget": 0
   },
   {
-   "key": "The zip holds a file that is not a picture or part of a bundle.",
-   "display": "The zip holds a file that is not a picture or part of a bundle.",
+   "key": "The zip holds a file that is not a picture, a sound or part of a bundle.",
+   "display": "The zip holds a file that is not a picture, a sound or part of a bundle.",
    "context": "",
    "section": "Bundle Rules",
    "tooltip": false,
-   "budget": 0
+   "budget": 0,
+   "new": true
   },
   {
    "key": "The bundle holds too many files.",
@@ -10785,6 +12154,33 @@
    "section": "Bundle Rules",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "A sound in the bundle is not a WAV or MP3 it can play.",
+   "display": "A sound in the bundle is not a WAV or MP3 it can play.",
+   "context": "",
+   "section": "Bundle Rules",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "A sound in the bundle is longer than 5 seconds or larger than 1 MB.",
+   "display": "A sound in the bundle is longer than 5 seconds or larger than 1 MB.",
+   "context": "",
+   "section": "Bundle Rules",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "A sound this layout's rules play is not in the sounds folder.",
+   "display": "A sound this layout's rules play is not in the sounds folder.",
+   "context": "",
+   "section": "Bundle Rules",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "The zip could not be read. If it was still being copied, put it in the folder again.",
@@ -11831,14 +13227,6 @@
    "budget": 0
   },
   {
-   "key": "Banner",
-   "display": "Banner",
-   "context": "",
-   "section": "Consumable Catalog",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
    "key": "Lick a Banner",
    "display": "Lick a Banner",
    "context": "",
@@ -12480,14 +13868,6 @@
    "budget": 0
   },
   {
-   "key": "Width",
-   "display": "Width",
-   "context": "",
-   "section": "Edit Selection",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
    "key": "Move",
    "display": "Move",
    "context": "",
@@ -12639,6 +14019,141 @@
    "section": "Emoji Picker",
    "tooltip": true,
    "budget": 160
+  },
+  {
+   "key": "Sans serif",
+   "display": "Sans serif",
+   "context": "",
+   "section": "Font Browser",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Serif",
+   "display": "Serif",
+   "context": "",
+   "section": "Font Browser",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Display",
+   "display": "Display",
+   "context": "",
+   "section": "Font Browser",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Handwriting",
+   "display": "Handwriting",
+   "context": "",
+   "section": "Font Browser",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Monospace",
+   "display": "Monospace",
+   "context": "",
+   "section": "Font Browser",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Welcome, traveller! Ãpfel, GrÃ¶Ãþ, cafÃ©, niÃ±o.",
+   "display": "Welcome, traveller! Ãpfel, GrÃ¶Ãþ, cafÃ©, niÃ±o.",
+   "context": "",
+   "section": "Font Browser",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Previews are downloaded from the Google Fonts collection on GitHub.",
+   "display": "Previews are downloaded from the Google Fonts collection on GitHub.",
+   "context": "",
+   "section": "Font Browser",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Category",
+   "display": "Category",
+   "context": "",
+   "section": "Font Browser",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Sample text",
+   "display": "Sample text",
+   "context": "",
+   "section": "Font Browser",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Fonts shown:",
+   "display": "Fonts shown:",
+   "context": "",
+   "section": "Font Browser",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "No fonts match the search.",
+   "display": "No fonts match the search.",
+   "context": "",
+   "section": "Font Browser",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "(in use)",
+   "display": "(in use)",
+   "context": "",
+   "section": "Font Browser",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Use This Font",
+   "display": "Use This Font",
+   "context": "",
+   "section": "Font Browser",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Could not be downloaded.",
+   "display": "Could not be downloaded.",
+   "context": "",
+   "section": "Font Browser",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Missing letters:",
+   "display": "Missing letters:",
+   "context": "",
+   "section": "Font Browser",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "Tooltip background",
@@ -13568,6 +15083,15 @@
    "new": true
   },
   {
+   "key": "Bar texture",
+   "display": "Bar texture",
+   "context": "",
+   "section": "Game Pictures",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "Parchment 1",
    "display": "Parchment 1",
    "context": "",
@@ -13634,6 +15158,96 @@
    "section": "General",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "Pie UI: Picture switch %d",
+   "display": "Pie UI: Picture switch %d",
+   "context": "",
+   "section": "General",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Blocked player has joined your squad - %s",
+   "display": "Blocked player has joined your squad - %s",
+   "context": "",
+   "section": "General",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Blocked player has joined your party - %s",
+   "display": "Blocked player has joined your party - %s",
+   "context": "",
+   "section": "General",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Friend has joined your squad - %s",
+   "display": "Friend has joined your squad - %s",
+   "context": "",
+   "section": "General",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Friend has joined your party - %s",
+   "display": "Friend has joined your party - %s",
+   "context": "",
+   "section": "General",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Download Fonts",
+   "display": "Download Fonts",
+   "context": "",
+   "section": "Google Fonts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "This layout uses fonts that are not on this computer yet:",
+   "display": "This layout uses fonts that are not on this computer yet:",
+   "context": "",
+   "section": "Google Fonts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Pie UI can download them from the Google Fonts collection on GitHub. Until then, the default font is used.",
+   "display": "Pie UI can download them from the Google Fonts collection on GitHub. Until then, the default font is used.",
+   "context": "",
+   "section": "Google Fonts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Remember my choice",
+   "display": "Remember my choice",
+   "context": "",
+   "section": "Google Fonts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Use Default Font",
+   "display": "Use Default Font",
+   "context": "",
+   "section": "Google Fonts",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "No leader",
@@ -13828,6 +15442,15 @@
    "section": "Image Layers",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "My class emblem",
+   "display": "My class emblem",
+   "context": "",
+   "section": "Image Layers",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "Picture|default name of a picture",
@@ -15311,6 +16934,15 @@
    "budget": 0
   },
   {
+   "key": "Delete this bookmark?",
+   "display": "Delete this bookmark?",
+   "context": "",
+   "section": "Minimap",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "Mentor %s",
    "display": "Mentor %s",
    "context": "",
@@ -16019,6 +17651,15 @@
    "budget": 0
   },
   {
+   "key": "Dodge segments at least",
+   "display": "Dodge segments at least",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "Casting",
    "display": "Casting",
    "context": "",
@@ -16116,6 +17757,15 @@
    "budget": 0
   },
   {
+   "key": "Map has a meta",
+   "display": "Map has a meta",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "Time of day",
    "display": "Time of day",
    "context": "",
@@ -16130,6 +17780,15 @@
    "section": "Rules Editor",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "Unread whispers",
+   "display": "Unread whispers",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "Commander tag on the map",
@@ -16196,6 +17855,132 @@
    "budget": 0
   },
   {
+   "key": "Bar crossed a level",
+   "display": "Bar crossed a level",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Dodge segment changed",
+   "display": "Dodge segment changed",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Level up",
+   "display": "Level up",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Target defeated",
+   "display": "Target defeated",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Target breakbar broken",
+   "display": "Target breakbar broken",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Reward tray item added",
+   "display": "Reward tray item added",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Guildmate nearby",
+   "display": "Guildmate nearby",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Contact joined my group",
+   "display": "Contact joined my group",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Vote kick started",
+   "display": "Vote kick started",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Picture hovered",
+   "display": "Picture hovered",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Picture clicked",
+   "display": "Picture clicked",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Picture near the mouse",
+   "display": "Picture near the mouse",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Element hovered",
+   "display": "Element hovered",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Element near the mouse",
+   "display": "Element near the mouse",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "Movement",
    "display": "Movement",
    "context": "",
@@ -16228,6 +18013,15 @@
    "budget": 0
   },
   {
+   "key": "Mouse",
+   "display": "Mouse",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "Full map open",
    "display": "Full map open",
    "context": "",
@@ -16242,6 +18036,15 @@
    "section": "Rules Editor",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "Competitive (WvW or PvP)",
+   "display": "Competitive (WvW or PvP)",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "Veteran",
@@ -16276,16 +18079,107 @@
    "budget": 0
   },
   {
-   "key": "Whisper",
-   "display": "Whisper",
+   "key": "Any rank",
+   "display": "Any rank",
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0
+   "budget": 0,
+   "new": true
   },
   {
-   "key": "Guild",
-   "display": "Guild",
+   "key": "Veteran or higher",
+   "display": "Veteran or higher",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Elite or higher",
+   "display": "Elite or higher",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Champion or higher",
+   "display": "Champion or higher",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Normal",
+   "display": "Normal",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Veteran or lower",
+   "display": "Veteran or lower",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Elite or lower",
+   "display": "Elite or lower",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Champion or lower",
+   "display": "Champion or lower",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Veteran only",
+   "display": "Veteran only",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Elite only",
+   "display": "Elite only",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Champion only",
+   "display": "Champion only",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Whisper",
+   "display": "Whisper",
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
@@ -16356,6 +18250,87 @@
    "budget": 0
   },
   {
+   "key": "A friend joins my group",
+   "display": "A friend joins my group",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "A blocked player joins my group",
+   "display": "A blocked player joins my group",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Rises to",
+   "display": "Rises to",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Falls below",
+   "display": "Falls below",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Any segment",
+   "display": "Any segment",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Segment %d|a dodge segment of the endurance bar, counted from its start",
+   "display": "Segment %d",
+   "context": "a dodge segment of the endurance bar, counted from its start",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Emptied",
+   "display": "Emptied",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Filled",
+   "display": "Filled",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Character level",
+   "display": "Character level",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "Main|the main profession resource",
    "display": "Main",
    "context": "the main profession resource",
@@ -16406,6 +18381,113 @@
    "new": true
   },
   {
+   "key": "Choose a picture",
+   "display": "Choose a picture",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Choose an element",
+   "display": "Choose an element",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Within",
+   "display": "Within",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Hold for",
+   "display": "Hold for",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Until clicked again",
+   "display": "Until clicked again",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "For a while",
+   "display": "For a while",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "On its own|a switch picture in no set",
+   "display": "On its own",
+   "context": "a switch picture in no set",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Set %d|a set of switch pictures, only one on at a time",
+   "display": "Set %d",
+   "context": "a set of switch pictures, only one on at a time",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Switching one picture of a set on switches the others in that set off.",
+   "display": "Switching one picture of a set on switches the others in that set off.",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "No keybind",
+   "display": "No keybind",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Keybind: Picture switch %d",
+   "display": "Keybind: Picture switch %d",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Set the key itself in the Nexus keybinds, under Pie UI.",
+   "display": "Set the key itself in the Nexus keybinds, under Pie UI.",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
    "key": "The extra resource a few specializations have, drawn beside the main one.",
    "display": "The extra resource a few specializations have, drawn beside the main one.",
    "context": "",
@@ -16446,14 +18528,6 @@
    "budget": 0
   },
   {
-   "key": "Hold for",
-   "display": "Hold for",
-   "context": "",
-   "section": "Rules Editor",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
    "key": "This choice comes from a newer version of Pie UI, so it never happens. Pick the condition again to reset it.",
    "display": "This choice comes from a newer version of Pie UI, so it never happens. Pick the condition again to reset it.",
    "context": "",
@@ -16476,6 +18550,51 @@
    "section": "Rules Editor",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "Choose a picture from this layout. Until then, this never holds.",
+   "display": "Choose a picture from this layout. Until then, this never holds.",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Clicking the picture switches this on and off. Clicks on it no longer reach the game.",
+   "display": "Clicking the picture switches this on and off. Clicks on it no longer reach the game.",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Clicks on the picture no longer reach the game.",
+   "display": "Clicks on the picture no longer reach the game.",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "This needs Map Meta switched on in Settings. Until then, this never holds.",
+   "display": "This needs Map Meta switched on in Settings. Until then, this never holds.",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Choose an element. Until then, this never holds.",
+   "display": "Choose an element. Until then, this never holds.",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "This character has no second resource, so this never holds.",
@@ -16580,6 +18699,78 @@
    "section": "Rules Editor",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "Play a sound",
+   "display": "Play a sound",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Plays when the rule starts to hold. Sounds go in addons/PieUI/tim/sounds; a bundle brings its own.",
+   "display": "Plays when the rule starts to hold. Sounds go in addons/PieUI/tim/sounds; a bundle brings its own.",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "When it fires again",
+   "display": "When it fires again",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Every time",
+   "display": "Every time",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Not while playing",
+   "display": "Not while playing",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Once",
+   "display": "Once",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Plays again at each new moment while the rule holds, for short sounds, or waits until the rule stops holding.",
+   "display": "Plays again at each new moment while the rule holds, for short sounds, or waits until the rule stops holding.",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Volume",
+   "display": "Volume",
+   "context": "",
+   "section": "Rules Editor",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "Unknown element",
@@ -17761,6 +19952,167 @@
    "budget": 160
   },
   {
+   "key": "Wear another theme's notification icon. The icon brings its own flash colour with it.",
+   "display": "Wear another theme's notification icon. The icon brings its own flash colour with it.",
+   "context": "",
+   "section": "Settings > Messenger",
+   "tooltip": true,
+   "budget": 160
+  },
+  {
+   "key": "Open Messenger Settings",
+   "display": "Open Messenger Settings",
+   "context": "",
+   "section": "Settings > Messenger",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "FLOATING ICON",
+   "display": "FLOATING ICON",
+   "context": "",
+   "section": "Settings > Messenger",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Use a different theme's icon",
+   "display": "Use a different theme's icon",
+   "context": "",
+   "section": "Settings > Messenger",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "This layout has its own picture for the icon, and it is shown instead of any theme's icon.",
+   "display": "This layout has its own picture for the icon, and it is shown instead of any theme's icon.",
+   "context": "",
+   "section": "Settings > Messenger",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "messenger.icon.picture",
+   "display": "messenger.icon.picture",
+   "context": "",
+   "section": "Settings > Messenger",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Tint with the flash colour",
+   "display": "Tint with the flash colour",
+   "context": "",
+   "section": "Settings > Messenger",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "The Rules tab can make the floating icon move, for example bounce while a whisper is unread. The button in the chat window stays still.",
+   "display": "The Rules tab can make the floating icon move, for example bounce while a whisper is unread. The button in the chat window stays still.",
+   "context": "",
+   "section": "Settings > Messenger",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Handle whispers in the Messenger",
+   "display": "Handle whispers in the Messenger",
+   "context": "",
+   "section": "Settings > Messenger",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Shows incoming and outgoing whispers in the Messenger instead of the chat window.",
+   "display": "Shows incoming and outgoing whispers in the Messenger instead of the chat window.",
+   "context": "",
+   "section": "Settings > Messenger",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Click the icon to open the Messenger. It flashes and shows a badge on unread whispers.",
+   "display": "Click the icon to open the Messenger. It flashes and shows a badge on unread whispers.",
+   "context": "",
+   "section": "Settings > Messenger",
+   "tooltip": true,
+   "budget": 160
+  },
+  {
+   "key": "Floating",
+   "display": "Floating",
+   "context": "",
+   "section": "Settings > Messenger",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "In chat window",
+   "display": "In chat window",
+   "context": "",
+   "section": "Settings > Messenger",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "While the chat window cannot show it, the floating icon appears for unread whispers.",
+   "display": "While the chat window cannot show it, the floating icon appears for unread whispers.",
+   "context": "",
+   "section": "Settings > Messenger",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Tip: unlock the UI (General) to drag the icon into place.",
+   "display": "Tip: unlock the UI (General) to drag the icon into place.",
+   "context": "",
+   "section": "Settings > Messenger",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Play sound on incoming whisper",
+   "display": "Play sound on incoming whisper",
+   "context": "",
+   "section": "Settings > Messenger",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "HISTORY",
+   "display": "HISTORY",
+   "context": "",
+   "section": "Settings > Messenger",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Clear Messenger History",
+   "display": "Clear Messenger History",
+   "context": "",
+   "section": "Settings > Messenger",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Deletes every Messenger conversation and its saved history. This cannot be undone.",
+   "display": "Deletes every Messenger conversation and its saved history. This cannot be undone.",
+   "context": "",
+   "section": "Settings > Messenger",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "Instant",
    "display": "Instant",
    "context": "",
@@ -17809,14 +20161,6 @@
    "budget": 0
   },
   {
-   "key": "Mixed",
-   "display": "Mixed",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
    "key": "Slightly rounded",
    "display": "Slightly rounded",
    "context": "",
@@ -17827,6 +20171,14 @@
   {
    "key": "Rounded",
    "display": "Rounded",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Mixed",
+   "display": "Mixed",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -17865,14 +20217,6 @@
    "budget": 0
   },
   {
-   "key": "The theme every layout uses. A layout can choose its own instead, just below.",
-   "display": "The theme every layout uses. A layout can choose its own instead, just below.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
-  },
-  {
    "key": "exit leave instance dungeon fractal raid strike|search keyword",
    "display": "exit leave instance dungeon fractal raid strike",
    "context": "search keyword",
@@ -17881,12 +20225,12 @@
    "budget": 0
   },
   {
-   "key": "Every layout uses this theme unless it picks its own below. Undo does not change it.",
-   "display": "Every layout uses this theme unless it picks its own below. Undo does not change it.",
+   "key": "The theme every layout uses. A layout can choose its own instead, just below.",
+   "display": "The theme every layout uses. A layout can choose its own instead, just below.",
    "context": "",
    "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
+   "tooltip": true,
+   "budget": 160
   },
   {
    "key": "compass radar map rotate zoom|search keyword",
@@ -17905,8 +20249,8 @@
    "budget": 0
   },
   {
-   "key": "This layout uses its own theme.",
-   "display": "This layout uses its own theme.",
+   "key": "Every layout uses this theme unless it picks its own below. Undo does not change it.",
+   "display": "Every layout uses this theme unless it picks its own below. Undo does not change it.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -17945,6 +20289,14 @@
    "budget": 0
   },
   {
+   "key": "This layout uses its own theme.",
+   "display": "This layout uses its own theme.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
    "key": "Other pictures",
    "display": "Other pictures",
    "context": "",
@@ -17961,17 +20313,17 @@
    "budget": 0
   },
   {
-   "key": "Portrait opacity",
-   "display": "Portrait opacity",
-   "context": "",
+   "key": "delete remove my themes bundle theme global|search keyword",
+   "display": "delete remove my themes bundle theme global",
+   "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
   },
   {
-   "key": "delete remove my themes bundle theme global|search keyword",
-   "display": "delete remove my themes bundle theme global",
-   "context": "search keyword",
+   "key": "Portrait opacity",
+   "display": "Portrait opacity",
+   "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
@@ -18058,6 +20410,24 @@
    "budget": 0
   },
   {
+   "key": "class mechanic orb liquid initiative life force energy adrenaline heat|search keyword",
+   "display": "class mechanic orb liquid initiative life force energy adrenaline heat",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "class mechanic orb liquid malice shadow force shades cartridges|search keyword",
+   "display": "class mechanic orb liquid malice shadow force shades cartridges",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "skillbar skills weapon utility elite mount|search keyword",
    "display": "skillbar skills weapon utility elite mount",
    "context": "search keyword",
@@ -18074,39 +20444,12 @@
    "budget": 0
   },
   {
-   "key": "own buttons split separate one click chair instrument tonic toy|search keyword",
-   "display": "own buttons split separate one click chair instrument tonic toy",
-   "context": "search keyword",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
    "key": "Looking up...",
    "display": "Looking up...",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
-  },
-  {
-   "key": "own buttons split separate one click raptor griffon skyscale|search keyword",
-   "display": "own buttons split separate one click raptor griffon skyscale",
-   "context": "search keyword",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
-   "key": "From the theme until a picture or colour is chosen for this panel.",
-   "display": "From the theme until a picture or colour is chosen for this panel.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
   },
   {
    "key": "Shows this fill level while this tab is open, so a look can be checked without earning experience.",
@@ -18125,21 +20468,13 @@
    "budget": 0
   },
   {
-   "key": "own buttons split separate one click skiff fishing waypoint|search keyword",
-   "display": "own buttons split separate one click skiff fishing waypoint",
-   "context": "search keyword",
+   "key": "From the theme until a picture or colour is chosen for this panel.",
+   "display": "From the theme until a picture or colour is chosen for this panel.",
+   "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0,
    "new": true
-  },
-  {
-   "key": "Make My Own Theme",
-   "display": "Make My Own Theme",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
   },
   {
    "key": "The game never shows this effect.",
@@ -18148,6 +20483,32 @@
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "Fill from the other end",
+   "display": "Fill from the other end",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "own buttons split separate one click chair instrument tonic toy|search keyword",
+   "display": "own buttons split separate one click chair instrument tonic toy",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "own buttons split separate one click raptor griffon skyscale|search keyword",
+   "display": "own buttons split separate one click raptor griffon skyscale",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "The Native marker keeps the game's colours.",
@@ -18159,17 +20520,52 @@
    "new": true
   },
   {
-   "key": "Fill from the other end",
-   "display": "Fill from the other end",
+   "key": "Copy Rules To...",
+   "display": "Copy Rules To...",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "own buttons split separate one click skiff fishing waypoint|search keyword",
+   "display": "own buttons split separate one click skiff fishing waypoint",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "width|search keyword",
+   "display": "width",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Make My Own Theme",
+   "display": "Make My Own Theme",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
   },
   {
-   "key": "width|search keyword",
-   "display": "width",
+   "key": "round rounded square squircle circle shape bank|search keyword",
+   "display": "round rounded square squircle circle shape bank",
    "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Set marker colour",
+   "display": "Set marker colour",
+   "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
@@ -18183,17 +20579,27 @@
    "budget": 160
   },
   {
+   "key": "IN SETTINGS",
+   "display": "IN SETTINGS",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "IN THE LAYOUT DESIGNER",
+   "display": "IN THE LAYOUT DESIGNER",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "chill chilled cooldown slow|search keyword",
    "display": "chill chilled cooldown slow",
    "context": "search keyword",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Set marker colour",
-   "display": "Set marker colour",
-   "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
@@ -18215,32 +20621,6 @@
    "budget": 0
   },
   {
-   "key": "sort|search keyword",
-   "display": "sort",
-   "context": "search keyword",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "IN SETTINGS",
-   "display": "IN SETTINGS",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
-   "key": "IN THE LAYOUT DESIGNER",
-   "display": "IN THE LAYOUT DESIGNER",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
    "key": "Game picture %u",
    "display": "Game picture %u",
    "context": "",
@@ -18250,17 +20630,8 @@
    "new": true
   },
   {
-   "key": "forget remember reset roles tags|search keyword",
-   "display": "forget remember reset roles tags",
-   "context": "search keyword",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
-   "key": "voice speaking talking muted deafened discordant nickname|search keyword",
-   "display": "voice speaking talking muted deafened discordant nickname",
+   "key": "sort|search keyword",
+   "display": "sort",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -18276,16 +20647,8 @@
    "new": true
   },
   {
-   "key": "No themes made or installed yet.",
-   "display": "No themes made or installed yet.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "image picture png jpg art frame background overlay controller custom artwork pictures images in front behind order stack z-order depth|search keyword",
-   "display": "image picture png jpg art frame background overlay controller custom artwork pictures images in front behind order stack z-order depth",
+   "key": "forget remember reset roles tags|search keyword",
+   "display": "forget remember reset roles tags",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -18293,24 +20656,8 @@
    "new": true
   },
   {
-   "key": "Delete Theme",
-   "display": "Delete Theme",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Rules for",
-   "display": "Rules for",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "hotbar skillbar native game mount backdrop|search keyword",
-   "display": "hotbar skillbar native game mount backdrop",
+   "key": "voice speaking talking muted deafened discordant nickname|search keyword",
+   "display": "voice speaking talking muted deafened discordant nickname",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -18335,12 +20682,79 @@
    "new": true
   },
   {
+   "key": "No themes made or installed yet.",
+   "display": "No themes made or installed yet.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "image picture png jpg art frame background overlay controller custom artwork pictures images in front behind order stack z-order depth|search keyword",
+   "display": "image picture png jpg art frame background overlay controller custom artwork pictures images in front behind order stack z-order depth",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "hotbar skillbar native game mount backdrop|search keyword",
+   "display": "hotbar skillbar native game mount backdrop",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Replace Rules",
+   "display": "Replace Rules",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Delete Theme",
+   "display": "Delete Theme",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
    "key": "rotate turn mirror|search keyword",
    "display": "rotate turn mirror",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "Charge line thickness",
+   "display": "Charge line thickness",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "This sprite sheet is larger than 2048 x 2048 pixels or 4096 pixels on a side. Make it smaller in an image editor.",
+   "display": "This sprite sheet is larger than 2048 x 2048 pixels or 4096 pixels on a side. Make it smaller in an image editor.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Tick the elements to copy to.",
+   "display": "Tick the elements to copy to.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "behind front back order depth|search keyword",
@@ -18351,12 +20765,21 @@
    "budget": 0
   },
   {
-   "key": "%.0f px|slider unit: pixels. Translate only the 'px'",
-   "display": "%.0f px",
-   "context": "slider unit: pixels. Translate only the 'px'",
+   "key": "This picture is larger than 512 x 512 pixels. Make it smaller in an image editor.",
+   "display": "This picture is larger than 512 x 512 pixels. Make it smaller in an image editor.",
+   "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "Some of these elements have rules. Replace them?",
+   "display": "Some of these elements have rules. Replace them?",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "atlas cells tiles frames animation|search keyword",
@@ -18375,20 +20798,12 @@
    "budget": 0
   },
   {
-   "key": "Edit",
-   "display": "Edit",
+   "key": "The line that grows around a charged skill's slot as its next charge builds. Never thicker than a quarter of the slot.",
+   "display": "The line that grows around a charged skill's slot as its next charge builds. Never thicker than a quarter of the slot.",
    "context": "",
    "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Charge line thickness",
-   "display": "Charge line thickness",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
+   "tooltip": true,
+   "budget": 160
   },
   {
    "key": "status bar tray strip widgets|search keyword",
@@ -18407,8 +20822,16 @@
    "budget": 0
   },
   {
-   "key": "This sprite sheet is larger than 2048 x 2048 pixels or 4096 pixels on a side. Make it smaller in an image editor.",
-   "display": "This sprite sheet is larger than 2048 x 2048 pixels or 4096 pixels on a side. Make it smaller in an image editor.",
+   "key": "Edit",
+   "display": "Edit",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Set charge line colour",
+   "display": "Set charge line colour",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -18423,16 +20846,17 @@
    "budget": 0
   },
   {
-   "key": "The line that grows around a charged skill's slot as its next charge builds. Never thicker than a quarter of the slot.",
-   "display": "The line that grows around a charged skill's slot as its next charge builds. Never thicker than a quarter of the slot.",
+   "key": "GAME PICTURES",
+   "display": "GAME PICTURES",
    "context": "",
    "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
-   "key": "This picture is larger than 512 x 512 pixels. Make it smaller in an image editor.",
-   "display": "This picture is larger than 512 x 512 pixels. Make it smaller in an image editor.",
+   "key": "This fill map cannot be used, so the picture fills from left to right.",
+   "display": "This fill map cannot be used, so the picture fills from left to right.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -18455,8 +20879,17 @@
    "budget": 0
   },
   {
-   "key": "Set charge line colour",
-   "display": "Set charge line colour",
+   "key": "Pictures from the game itself, read from its own files. Nothing is copied into a bundle that uses them.",
+   "display": "Pictures from the game itself, read from its own files. Nothing is copied into a bundle that uses them.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "PREVIEW",
+   "display": "PREVIEW",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -18479,15 +20912,6 @@
    "budget": 0
   },
   {
-   "key": "GAME PICTURES",
-   "display": "GAME PICTURES",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
    "key": "casting channel interrupt timer|search keyword",
    "display": "casting channel interrupt timer",
    "context": "search keyword",
@@ -18496,37 +20920,12 @@
    "budget": 0
   },
   {
-   "key": "This fill map cannot be used, so the picture fills from left to right.",
-   "display": "This fill map cannot be used, so the picture fills from left to right.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Pictures from the game itself, read from its own files. Nothing is copied into a bundle that uses them.",
-   "display": "Pictures from the game itself, read from its own files. Nothing is copied into a bundle that uses them.",
+   "key": "Off, the line uses the theme's accent colour.",
+   "display": "Off, the line uses the theme's accent colour.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
-  },
-  {
-   "key": "The theme for all layouts goes back to the default, and layouts using this theme follow it. This cannot be undone.",
-   "display": "The theme for all layouts goes back to the default, and layouts using this theme follow it. This cannot be undone.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "PREVIEW",
-   "display": "PREVIEW",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
+   "budget": 160
   },
   {
    "key": "malice shadow force charge detach|search keyword",
@@ -18546,25 +20945,35 @@
    "budget": 0
   },
   {
-   "key": "Layouts using this theme go back to the theme for all layouts. This cannot be undone.",
-   "display": "Layouts using this theme go back to the theme for all layouts. This cannot be undone.",
-   "context": "",
+   "key": "%.1f min|slider unit: minutes. Translate only the 'min'",
+   "display": "%.1f min",
+   "context": "slider unit: minutes. Translate only the 'min'",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Off, the line uses the theme's accent colour.",
-   "display": "Off, the line uses the theme's accent colour.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
+   "budget": 0,
+   "new": true
   },
   {
    "key": "dialogue dialog npc talk speech vendor|search keyword",
    "display": "dialogue dialog npc talk speech vendor",
    "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Comes with a bundle. Copy it to change it.",
+   "display": "Comes with a bundle. Copy it to change it.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Out-of-range underline thickness",
+   "display": "Out-of-range underline thickness",
+   "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
@@ -18580,39 +20989,6 @@
   {
    "key": "split separate pieces|search keyword",
    "display": "split separate pieces",
-   "context": "search keyword",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Every element with rules has its own page.",
-   "display": "Every element with rules has its own page.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Out-of-range underline thickness",
-   "display": "Out-of-range underline thickness",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "%.1f min|slider unit: minutes. Translate only the 'min'",
-   "display": "%.1f min",
-   "context": "slider unit: minutes. Translate only the 'min'",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
-   "key": "tim messenger whisper message dm private|search keyword",
-   "display": "tim messenger whisper message dm private",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -18635,24 +21011,16 @@
    "budget": 0
   },
   {
+   "key": "tim messenger whisper message dm private|search keyword",
+   "display": "tim messenger whisper message dm private",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
    "key": "toast popup alert notification preview animation fade slide yellow|search keyword",
    "display": "toast popup alert notification preview animation fade slide yellow",
-   "context": "search keyword",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "preview animation fade slide colour|search keyword",
-   "display": "preview animation fade slide colour",
-   "context": "search keyword",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "move resize unlock reset position preset|search keyword",
-   "display": "move resize unlock reset position preset",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -18667,12 +21035,55 @@
    "budget": 0
   },
   {
+   "key": "preview animation fade slide colour|search keyword",
+   "display": "preview animation fade slide colour",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Copy as My Theme",
+   "display": "Copy as My Theme",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "move resize unlock reset position preset|search keyword",
+   "display": "move resize unlock reset position preset",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
    "key": "Off, the underline is red.",
    "display": "Off, the underline is red.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
    "budget": 160
+  },
+  {
+   "key": "google typeface|search keyword",
+   "display": "google typeface",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Copies this theme into a new theme to recolour, and opens it in the editor. If this layout uses it, the layout switches to the copy.",
+   "display": "Copies this theme into a new theme to recolour, and opens it in the editor. If this layout uses it, the layout switches to the copy.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
   },
   {
    "key": "language scale theme keybind hotkey colour color hotbar slot bar corner radius rounded square circle shape|search keyword",
@@ -18699,12 +21110,29 @@
    "budget": 0
   },
   {
-   "key": "typeface text size ttf|search keyword",
-   "display": "typeface text size ttf",
-   "context": "search keyword",
+   "key": "Rules for",
+   "display": "Rules for",
+   "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "The theme for all layouts goes back to the default, and layouts using this theme follow it. This cannot be undone.",
+   "display": "The theme for all layouts goes back to the default, and layouts using this theme follow it. This cannot be undone.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "disc floating bare background native|search keyword",
+   "display": "disc floating bare background native",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "Set slower recharge colour",
@@ -18713,6 +21141,40 @@
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "icon picture sprite sheet hover game menu contacts hero inventory mail guild wvw pvp wizard vault hall monuments black lion trading|search keyword",
+   "display": "icon picture sprite sheet hover game menu contacts hero inventory mail guild wvw pvp wizard vault hall monuments black lion trading",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Layouts using this theme go back to the theme for all layouts. This cannot be undone.",
+   "display": "Layouts using this theme go back to the theme for all layouts. This cannot be undone.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "typeface text size ttf|search keyword",
+   "display": "typeface text size ttf",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "google download web|search keyword",
+   "display": "google download web",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "Cooldown numbers while skills recharge slower than normal. Off, the game's own cyan.",
@@ -18763,24 +21225,16 @@
    "budget": 0
   },
   {
-   "key": "Friendly",
-   "display": "Friendly",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Object / unknown",
-   "display": "Object / unknown",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
    "key": "MOVING FILL",
    "display": "MOVING FILL",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Friendly",
+   "display": "Friendly",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -18795,12 +21249,36 @@
    "budget": 0
   },
   {
+   "key": "Object / unknown",
+   "display": "Object / unknown",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
    "key": "A seamless picture that moves inside the fill. Two textures moving different ways look like churning liquid.",
    "display": "A seamless picture that moves inside the fill. Two textures moving different ways look like churning liquid.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
    "budget": 160
+  },
+  {
+   "key": "Every element with rules has its own page.",
+   "display": "Every element with rules has its own page.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Texture 2",
+   "display": "Texture 2",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
   },
   {
    "key": "Cast fill",
@@ -18813,14 +21291,6 @@
   {
    "key": "Interrupt",
    "display": "Interrupt",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Texture 2",
-   "display": "Texture 2",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -18867,16 +21337,16 @@
    "budget": 0
   },
   {
-   "key": "Set border colour",
-   "display": "Set border colour",
+   "key": "Health colour",
+   "display": "Health colour",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
   },
   {
-   "key": "Health colour",
-   "display": "Health colour",
+   "key": "Set border colour",
+   "display": "Set border colour",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -18923,6 +21393,47 @@
    "budget": 0
   },
   {
+   "key": "Fill map",
+   "display": "Fill map",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Dark areas fill first and light areas last. Without one, the picture fills from left to right.",
+   "display": "Dark areas fill first and light areas last. Without one, the picture fills from left to right.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160
+  },
+  {
+   "key": "Empty picture",
+   "display": "Empty picture",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "A slot frame or mask picture sets the shape.",
+   "display": "A slot frame or mask picture sets the shape.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Drawn under the fill, so an empty part still shows. Without one, a faint copy of the picture can stand in.",
+   "display": "Drawn under the fill, so an empty part still shows. Without one, a faint copy of the picture can stand in.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160
+  },
+  {
    "key": "Shown while the native hotbar is hidden.",
    "display": "Shown while the native hotbar is hidden.",
    "context": "",
@@ -18931,8 +21442,16 @@
    "budget": 0
   },
   {
-   "key": "Bar corners",
-   "display": "Bar corners",
+   "key": "Unlock the UI to pick an element on screen.",
+   "display": "Unlock the UI to pick an element on screen.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Show a faint copy when empty",
+   "display": "Show a faint copy when empty",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -18947,8 +21466,8 @@
    "budget": 0
   },
   {
-   "key": "Fill map",
-   "display": "Fill map",
+   "key": "The Native layout cannot be changed. Duplicate it to change its look.",
+   "display": "The Native layout cannot be changed. Duplicate it to change its look.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -18963,28 +21482,12 @@
    "budget": 0
   },
   {
-   "key": "Health, endurance, the cast bar and profession resources. Square is a new look: these bars have always had slightly rounded ends.",
-   "display": "Health, endurance, the cast bar and profession resources. Square is a new look: these bars have always had slightly rounded ends.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
-  },
-  {
    "key": "This picture is too large to show. Make it smaller in an image editor.",
    "display": "This picture is too large to show. Make it smaller in an image editor.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
-  },
-  {
-   "key": "Dark areas fill first and light areas last. Without one, the picture fills from left to right.",
-   "display": "Dark areas fill first and light areas last. Without one, the picture fills from left to right.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
   },
   {
    "key": "This file name cannot be opened.",
@@ -19003,62 +21506,13 @@
    "budget": 0
   },
   {
-   "key": "Empty picture",
-   "display": "Empty picture",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Drawn under the fill, so an empty part still shows. Without one, a faint copy of the picture can stand in.",
-   "display": "Drawn under the fill, so an empty part still shows. Without one, a faint copy of the picture can stand in.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
-  },
-  {
-   "key": "Background opacity",
-   "display": "Background opacity",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
-   "key": "Unlock the UI to pick an element on screen.",
-   "display": "Unlock the UI to pick an element on screen.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Fades the whole panel behind the messages, its colour and picture together. At 0 the text sits straight on the world.",
-   "display": "Fades the whole panel behind the messages, its colour and picture together. At 0 the text sits straight on the world.",
+   "key": "Off, these slots follow the corners set for every slot.",
+   "display": "Off, these slots follow the corners set for every slot.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
    "budget": 160,
    "new": true
-  },
-  {
-   "key": "Show a faint copy when empty",
-   "display": "Show a faint copy when empty",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "The Native layout cannot be changed. Duplicate it to change its look.",
-   "display": "The Native layout cannot be changed. Duplicate it to change its look.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
   },
   {
    "key": "This element's look is in Settings.",
@@ -19085,6 +21539,30 @@
    "budget": 0
   },
   {
+   "key": "(hidden in WvW and PvP)",
+   "display": "(hidden in WvW and PvP)",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Open Rules",
+   "display": "Open Rules",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Bar corners",
+   "display": "Bar corners",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
    "key": "Show while downed",
    "display": "Show while downed",
    "context": "",
@@ -19101,25 +21579,25 @@
    "budget": 0
   },
   {
-   "key": "(hidden in WvW and PvP)",
-   "display": "(hidden in WvW and PvP)",
+   "key": "Search settings",
+   "display": "Search settings",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
   },
   {
-   "key": "Bar colour",
-   "display": "Bar colour",
+   "key": "Health, endurance, the cast bar and profession resources. Square is a new look: these bars have always had slightly rounded ends.",
+   "display": "Health, endurance, the cast bar and profession resources. Square is a new look: these bars have always had slightly rounded ends.",
    "context": "",
    "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
+   "tooltip": true,
+   "budget": 160
   },
   {
-   "key": "Open Rules",
-   "display": "Open Rules",
-   "context": "",
+   "key": "%.1f%%|slider unit: percent. Translate only the '%%'",
+   "display": "%.1f%%",
+   "context": "slider unit: percent. Translate only the '%%'",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
@@ -19133,6 +21611,15 @@
    "budget": 0
   },
   {
+   "key": "Background opacity",
+   "display": "Background opacity",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "Colours the picture; white leaves it as it is. A white picture takes the exact colour, so one shape can be reused in many colours.",
    "display": "Colours the picture; white leaves it as it is. A white picture takes the exact colour, so one shape can be reused in many colours.",
    "context": "",
@@ -19141,36 +21628,13 @@
    "budget": 160
   },
   {
-   "key": "Search settings",
-   "display": "Search settings",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "%.1f%%|slider unit: percent. Translate only the '%%'",
-   "display": "%.1f%%",
-   "context": "slider unit: percent. Translate only the '%%'",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Off, the panel has no background.",
-   "display": "Off, the panel has no background.",
+   "key": "Fades the whole panel behind the messages, its colour and picture together. At 0 the text sits straight on the world.",
+   "display": "Fades the whole panel behind the messages, its colour and picture together. At 0 the text sits straight on the world.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160
-  },
-  {
-   "key": "Name colour",
-   "display": "Name colour",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
+   "budget": 160,
+   "new": true
   },
   {
    "key": "Needle picture",
@@ -19197,32 +21661,16 @@
    "budget": 160
   },
   {
-   "key": "Scale",
-   "display": "Scale",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "%.1fx|slider unit: a multiplier, as in 1.5x. Translate only the 'x'",
-   "display": "%.1fx",
-   "context": "slider unit: a multiplier, as in 1.5x. Translate only the 'x'",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Makes the whole party frame bigger or smaller, text included. Dragging the frame's width while the UI is unlocked does the same.",
-   "display": "Makes the whole party frame bigger or smaller, text included. Dragging the frame's width while the UI is unlocked does the same.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
-  },
-  {
    "key": "Dial face",
    "display": "Dial face",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Bar colour",
+   "display": "Bar colour",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -19235,14 +21683,6 @@
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
-  },
-  {
-   "key": "The panel behind the rows, not the rows themselves. Above 0 it stays on screen between pickups.",
-   "display": "The panel behind the rows, not the rows themselves. Above 0 it stays on screen between pickups.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
   },
   {
    "key": "Show these effects",
@@ -19293,21 +21733,20 @@
    "budget": 0
   },
   {
-   "key": "The box behind each notification, not its words. At 0 there is no box, so its pictures do not show.",
-   "display": "The box behind each notification, not its words. At 0 there is no box, so its pictures do not show.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160,
-   "new": true
-  },
-  {
    "key": "Icon + bar",
    "display": "Icon + bar",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "Off, the panel has no background.",
+   "display": "Off, the panel has no background.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160
   },
   {
    "key": "Needle hub across",
@@ -19350,28 +21789,12 @@
    "budget": 0
   },
   {
-   "key": "Corner size",
-   "display": "Corner size",
+   "key": "Name colour",
+   "display": "Name colour",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
-  },
-  {
-   "key": "Pixels at each edge of the picture that keep their shape when stretched, so round ends stay round. 0 stretches the whole picture.",
-   "display": "Pixels at each edge of the picture that keep their shape when stretched, so round ends stay round. 0 stretches the whole picture.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
-  },
-  {
-   "key": "The panel behind each notice, not the text itself. At 0 the text sits straight on the world.",
-   "display": "The panel behind each notice, not the text itself. At 0 the text sits straight on the world.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
   },
   {
    "key": "Pivot across",
@@ -19406,8 +21829,40 @@
    "budget": 0
   },
   {
+   "key": "Scale",
+   "display": "Scale",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "%.1fx|slider unit: a multiplier, as in 1.5x. Translate only the 'x'",
+   "display": "%.1fx",
+   "context": "slider unit: a multiplier, as in 1.5x. Translate only the 'x'",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
    "key": "Empty at",
    "display": "Empty at",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Makes the whole party frame bigger or smaller, text included. Dragging the frame's width while the UI is unlocked does the same.",
+   "display": "Makes the whole party frame bigger or smaller, text included. Dragging the frame's width while the UI is unlocked does the same.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160
+  },
+  {
+   "key": "Corner size",
+   "display": "Corner size",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -19430,13 +21885,12 @@
    "budget": 0
   },
   {
-   "key": "Fades the whole panel behind the rows, its colour and picture together. At 0 the text sits straight on the world.",
-   "display": "Fades the whole panel behind the rows, its colour and picture together. At 0 the text sits straight on the world.",
+   "key": "Pixels at each edge of the picture that keep their shape when stretched, so round ends stay round. 0 stretches the whole picture.",
+   "display": "Pixels at each edge of the picture that keep their shape when stretched, so round ends stay round. 0 stretches the whole picture.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Degrees clockwise from straight up. When the full angle is below the empty angle, the needle swings the other way.",
@@ -19445,6 +21899,54 @@
    "section": "Settings > shared labels",
    "tooltip": true,
    "budget": 160
+  },
+  {
+   "key": "Cells follow health",
+   "display": "Cells follow health",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "The panel behind the rows, not the rows themselves. Above 0 it stays on screen between pickups.",
+   "display": "The panel behind the rows, not the rows themselves. Above 0 it stays on screen between pickups.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160
+  },
+  {
+   "key": "Needle length",
+   "display": "Needle length",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "At 100%, the needle reaches from a centred pivot to the edge of the dial.",
+   "display": "At 100%, the needle reaches from a centred pivot to the edge of the dial.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160
+  },
+  {
+   "key": "Follow health shows the first cell at no health and the last cell at full health.",
+   "display": "Follow health shows the first cell at no health and the last cell at full health.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160
+  },
+  {
+   "key": "MOVEMENT",
+   "display": "MOVEMENT",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
   },
   {
    "key": "Stretch",
@@ -19465,6 +21967,14 @@
   {
    "key": "Keep shape, fill and crop",
    "display": "Keep shape, fill and crop",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Snap",
+   "display": "Snap",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -19495,68 +22005,13 @@
    "budget": 0
   },
   {
-   "key": "Cells follow health",
-   "display": "Cells follow health",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Needle length",
-   "display": "Needle length",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "The panel behind the rows, not the rows themselves. At 0 the text sits straight on the world.",
-   "display": "The panel behind the rows, not the rows themselves. At 0 the text sits straight on the world.",
+   "key": "The box behind each notification, not its words. At 0 there is no box, so its pictures do not show.",
+   "display": "The box behind each notification, not its words. At 0 there is no box, so its pictures do not show.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160
-  },
-  {
-   "key": "At 100%, the needle reaches from a centred pivot to the edge of the dial.",
-   "display": "At 100%, the needle reaches from a centred pivot to the edge of the dial.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
-  },
-  {
-   "key": "Fit",
-   "display": "Fit",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Follow health shows the first cell at no health and the last cell at full health.",
-   "display": "Follow health shows the first cell at no health and the last cell at full health.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
-  },
-  {
-   "key": "MOVEMENT",
-   "display": "MOVEMENT",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Snap",
-   "display": "Snap",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
+   "budget": 160,
+   "new": true
   },
   {
    "key": "Glide",
@@ -19575,24 +22030,24 @@
    "budget": 0
   },
   {
-   "key": "Keep corners keeps a frame's corners sharp at any size. Repeat tiles the picture at its own size.",
-   "display": "Keep corners keeps a frame's corners sharp at any size. Repeat tiles the picture at its own size.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
-  },
-  {
-   "key": "Pinned opacity",
-   "display": "Pinned opacity",
+   "key": "Fit",
+   "display": "Fit",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
   },
   {
-   "key": "Tile size",
-   "display": "Tile size",
+   "key": "The panel behind each notice, not the text itself. At 0 the text sits straight on the world.",
+   "display": "The panel behind each notice, not the text itself. At 0 the text sits straight on the world.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160
+  },
+  {
+   "key": "Speed",
+   "display": "Speed",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -19606,14 +22061,6 @@
    "tooltip": true,
    "budget": 160,
    "new": true
-  },
-  {
-   "key": "Speed",
-   "display": "Speed",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
   },
   {
    "key": "Grow right",
@@ -19632,16 +22079,8 @@
    "budget": 0
   },
   {
-   "key": "Scroll",
-   "display": "Scroll",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Also set by dragging the tray's corner when the UI is unlocked.",
-   "display": "Also set by dragging the tray's corner when the UI is unlocked.",
+   "key": "Keep corners keeps a frame's corners sharp at any size. Repeat tiles the picture at its own size.",
+   "display": "Keep corners keeps a frame's corners sharp at any size. Repeat tiles the picture at its own size.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
@@ -19664,12 +22103,29 @@
    "budget": 0
   },
   {
-   "key": "Size of each icon. Dragging the launcher's bottom-right corner while the UI is unlocked changes the same setting.",
-   "display": "Size of each icon. Dragging the launcher's bottom-right corner while the UI is unlocked changes the same setting.",
+   "key": "Fades the whole panel behind the rows, its colour and picture together. At 0 the text sits straight on the world.",
+   "display": "Fades the whole panel behind the rows, its colour and picture together. At 0 the text sits straight on the world.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Tile size",
+   "display": "Tile size",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Don't wrap",
+   "display": "Don't wrap",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
   },
   {
    "key": "One per pip",
@@ -19681,8 +22137,8 @@
    "new": true
   },
   {
-   "key": "Don't wrap",
-   "display": "Don't wrap",
+   "key": "Scroll",
+   "display": "Scroll",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -19695,6 +22151,14 @@
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "The panel behind the rows, not the rows themselves. At 0 the text sits straight on the world.",
+   "display": "The panel behind the rows, not the rows themselves. At 0 the text sits straight on the world.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160
   },
   {
    "key": "Wrap up",
@@ -19720,30 +22184,6 @@
    "tooltip": true,
    "budget": 160,
    "new": true
-  },
-  {
-   "key": "%.2f tiles/s|slider unit: tiles per second. Translate only the 'tiles/s'",
-   "display": "%.2f tiles/s",
-   "context": "slider unit: tiles per second. Translate only the 'tiles/s'",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Idle opacity",
-   "display": "Idle opacity",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Icon opacity when idle. Jumps to fully visible when a message arrives.",
-   "display": "Icon opacity when idle. Jumps to fully visible when a message arrives.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
   },
   {
    "key": "NEEDLE",
@@ -19787,28 +22227,28 @@
    "new": true
   },
   {
+   "key": "Pinned opacity",
+   "display": "Pinned opacity",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "%.2f tiles/s|slider unit: tiles per second. Translate only the 'tiles/s'",
+   "display": "%.2f tiles/s",
+   "context": "slider unit: tiles per second. Translate only the 'tiles/s'",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
    "key": "Over",
    "display": "Over",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
-  },
-  {
-   "key": "Blend",
-   "display": "Blend",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Add brightens what is under the picture, for light and glows. Over covers it as usual.",
-   "display": "Add brightens what is under the picture, for light and glows. Over covers it as usual.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
   },
   {
    "key": "Set Out of combat to 0 to hide the section while idle. Unlock the UI (General) to drag and resize it.",
@@ -19819,12 +22259,38 @@
    "budget": 160
   },
   {
-   "key": "Original Size",
-   "display": "Original Size",
+   "key": "Blend",
+   "display": "Blend",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "Off, the panel is as wide as its font needs. On, it keeps the width below and long names wrap.",
+   "display": "Off, the panel is as wide as its font needs. On, it keeps the width below and long names wrap.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Add brightens what is under the picture, for light and glows. Over covers it as usual.",
+   "display": "Add brightens what is under the picture, for light and glows. Over covers it as usual.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160
+  },
+  {
+   "key": "Cells in the bar's order, one per icon, from Game Menu to Black Lion. An icon with no cell, or with its own picture, does not use the sheet.",
+   "display": "Cells in the bar's order, one per icon, from Game Menu to Black Lion. An icon with no cell, or with its own picture, does not use the sheet.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
   },
   {
    "key": "Cells in order: 0 to 9, then the colon, then an unlit 8. The clock picks the cell for each digit.",
@@ -19836,13 +22302,12 @@
    "new": true
   },
   {
-   "key": "Draws one cell of a grid of pictures, so related pictures can share one file. The cell can stay the same or the cells can play in turn.",
-   "display": "Draws one cell of a grid of pictures, so related pictures can share one file. The cell can stay the same or the cells can play in turn.",
+   "key": "Original Size",
+   "display": "Original Size",
    "context": "",
    "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160,
-   "new": true
+   "tooltip": false,
+   "budget": 0
   },
   {
    "key": "Every effect strip shares one skin, on the Effects page.",
@@ -19861,6 +22326,23 @@
    "budget": 0
   },
   {
+   "key": "Draws one cell of a grid of pictures, so related pictures can share one file. The cell can stay the same or the cells can play in turn.",
+   "display": "Draws one cell of a grid of pictures, so related pictures can share one file. The cell can stay the same or the cells can play in turn.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Also set by dragging the tray's corner when the UI is unlocked.",
+   "display": "Also set by dragging the tray's corner when the UI is unlocked.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160
+  },
+  {
    "key": "Columns",
    "display": "Columns",
    "context": "",
@@ -19877,12 +22359,36 @@
    "budget": 0
   },
   {
+   "key": "Size of each icon. Dragging the launcher's bottom-right corner while the UI is unlocked changes the same setting.",
+   "display": "Size of each icon. Dragging the launcher's bottom-right corner while the UI is unlocked changes the same setting.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160
+  },
+  {
    "key": "Cells used",
    "display": "Cells used",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "Idle opacity",
+   "display": "Idle opacity",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Icon opacity when idle. Jumps to fully visible when a message arrives.",
+   "display": "Icon opacity when idle. Jumps to fully visible when a message arrives.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160
   },
   {
    "key": "Draws one cell of a grid of pictures. Rules can pick which cell shows.",
@@ -19902,14 +22408,6 @@
    "new": true
   },
   {
-   "key": "One cell",
-   "display": "One cell",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
    "key": "Cell 1 for hostile targets, 2 for indifferent, 3 for friendly or neutral, 4 for objects. The same four as the target colours.",
    "display": "Cell 1 for hostile targets, 2 for indifferent, 3 for friendly or neutral, 4 for objects. The same four as the target colours.",
    "context": "",
@@ -19919,37 +22417,20 @@
    "new": true
   },
   {
+   "key": "One cell",
+   "display": "One cell",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
    "key": "Play cells",
    "display": "Play cells",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
-  },
-  {
-   "key": "Cells follow",
-   "display": "Cells follow",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Change cell after a pause",
-   "display": "Change cell after a pause",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
-   "key": "Play shows the cells one after another. Follow lets a value pick the cell, cell 1 at 0%.",
-   "display": "Play shows the cells one after another. Follow lets a value pick the cell, cell 1 at 0%.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
   },
   {
    "key": "Font face and size: see Fonts in the Layout Designer.",
@@ -19968,8 +22449,8 @@
    "budget": 0
   },
   {
-   "key": "Cells per second",
-   "display": "Cells per second",
+   "key": "Cells follow",
+   "display": "Cells follow",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -19984,12 +22465,13 @@
    "budget": 0
   },
   {
-   "key": "Random order",
-   "display": "Random order",
+   "key": "Change cell after a pause",
+   "display": "Change cell after a pause",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0
+   "budget": 0,
+   "new": true
   },
   {
    "key": "Sprite sheet",
@@ -20000,12 +22482,36 @@
    "budget": 0
   },
   {
+   "key": "Play shows the cells one after another. Follow lets a value pick the cell, cell 1 at 0%.",
+   "display": "Play shows the cells one after another. Follow lets a value pick the cell, cell 1 at 0%.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160
+  },
+  {
    "key": "Cells run left to right, then top to bottom. The first cell shows empty and the last shows full.",
    "display": "Cells run left to right, then top to bottom. The first cell shows empty and the last shows full.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
    "budget": 160
+  },
+  {
+   "key": "Cells per second",
+   "display": "Cells per second",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Random order",
+   "display": "Random order",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
   },
   {
    "key": "Target health",
@@ -20080,42 +22586,6 @@
    "budget": 160
   },
   {
-   "key": "Shortest wait",
-   "display": "Shortest wait",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
-   "key": "Shows one cell, then moves to another after a random pause.",
-   "display": "Shows one cell, then moves to another after a random pause.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160,
-   "new": true
-  },
-  {
-   "key": "Longest wait",
-   "display": "Longest wait",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
-   "key": "Play Now",
-   "display": "Play Now",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
    "key": "Horizontal bar",
    "display": "Horizontal bar",
    "context": "",
@@ -20140,8 +22610,60 @@
    "budget": 0
   },
   {
+   "key": "Shortest wait",
+   "display": "Shortest wait",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "Arc",
    "display": "Arc",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Shows one cell, then moves to another after a random pause.",
+   "display": "Shows one cell, then moves to another after a random pause.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Longest wait",
+   "display": "Longest wait",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Needle",
+   "display": "Needle",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Play Now",
+   "display": "Play Now",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Cells",
+   "display": "Cells",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -20156,12 +22678,12 @@
    "budget": 0
   },
   {
-   "key": "Custom",
-   "display": "Custom",
+   "key": "The map takes the outer outline of this picture's solid area, so inward curves are filled in. Its colours are not shown.",
+   "display": "The map takes the outer outline of this picture's solid area, so inward curves are filled in. Its colours are not shown.",
    "context": "",
    "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
+   "tooltip": true,
+   "budget": 160
   },
   {
    "key": "The cells play in turn while Play cells is on.",
@@ -20181,12 +22703,12 @@
    "new": true
   },
   {
-   "key": "Needle",
-   "display": "Needle",
+   "key": "The button's background, disc, icon and overlay take the shape of this picture's solid area. Its colours are not shown.",
+   "display": "The button's background, disc, icon and overlay take the shape of this picture's solid area. Its colours are not shown.",
    "context": "",
    "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
+   "tooltip": true,
+   "budget": 160
   },
   {
    "key": "A value picks the cell while Cells follow is on.",
@@ -20195,30 +22717,6 @@
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
-  },
-  {
-   "key": "Cells",
-   "display": "Cells",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "The map takes the outer outline of this picture's solid area, so inward curves are filled in. Its colours are not shown.",
-   "display": "The map takes the outer outline of this picture's solid area, so inward curves are filled in. Its colours are not shown.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
-  },
-  {
-   "key": "The button's background, disc, icon and overlay take the shape of this picture's solid area. Its colours are not shown.",
-   "display": "The button's background, disc, icon and overlay take the shape of this picture's solid area. Its colours are not shown.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
   },
   {
    "key": "Each chest's art, background and overlay take the shape of this picture's solid area. Its colours are not shown.",
@@ -20269,12 +22767,20 @@
    "budget": 160
   },
   {
-   "key": "Rotate",
-   "display": "Rotate",
+   "key": "Draw under other Pie UI windows",
+   "display": "Draw under other Pie UI windows",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "Draws this part beneath every other Pie UI window, as the reticle arcs are drawn. Suits a part that sits behind other windows.",
+   "display": "Draws this part beneath every other Pie UI window, as the reticle arcs are drawn. Suits a part that sits behind other windows.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160
   },
   {
    "key": "Undo",
@@ -20293,8 +22799,8 @@
    "budget": 0
   },
   {
-   "key": "Draw under other Pie UI windows",
-   "display": "Draw under other Pie UI windows",
+   "key": "Rotate",
+   "display": "Rotate",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -20303,14 +22809,6 @@
   {
    "key": "Not while the copy window is open.",
    "display": "Not while the copy window is open.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
-  },
-  {
-   "key": "Draws this part beneath every other Pie UI window, as the reticle arcs are drawn. Suits a part that sits behind other windows.",
-   "display": "Draws this part beneath every other Pie UI window, as the reticle arcs are drawn. Suits a part that sits behind other windows.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
@@ -20333,6 +22831,14 @@
    "budget": 160
   },
   {
+   "key": "Own colour",
+   "display": "Own colour",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
    "key": "Undoes this layout's last change.",
    "display": "Undoes this layout's last change.",
    "context": "",
@@ -20351,14 +22857,6 @@
   {
    "key": "Flip vertically",
    "display": "Flip vertically",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Own colour",
-   "display": "Own colour",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -20389,8 +22887,24 @@
    "budget": 0
   },
   {
+   "key": "Radius",
+   "display": "Radius",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
    "key": "Anticlockwise",
    "display": "Anticlockwise",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Thickness",
+   "display": "Thickness",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -20413,30 +22927,6 @@
    "budget": 0
   },
   {
-   "key": "%.2f Hz",
-   "display": "%.2f Hz",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Opacity",
-   "display": "Opacity",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Strength",
-   "display": "Strength",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
    "key": "Picture colours",
    "display": "Picture colours",
    "context": "",
@@ -20445,16 +22935,8 @@
    "budget": 0
   },
   {
-   "key": "Radius",
-   "display": "Radius",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Thickness",
-   "display": "Thickness",
+   "key": "%.2f Hz",
+   "display": "%.2f Hz",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -20469,12 +22951,12 @@
    "budget": 0
   },
   {
-   "key": "Tint colours the picture with the colour this part has without a skin.",
-   "display": "Tint colours the picture with the colour this part has without a skin.",
+   "key": "Strength",
+   "display": "Strength",
    "context": "",
    "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
+   "tooltip": false,
+   "budget": 0
   },
   {
    "key": "Fill thickness",
@@ -20485,14 +22967,6 @@
    "budget": 0
   },
   {
-   "key": "Tint colours the picture with the colour this part has without a skin, so low health and downed still show.",
-   "display": "Tint colours the picture with the colour this part has without a skin, so low health and downed still show.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
-  },
-  {
    "key": "How much of the arc's width the fill covers. Lower draws a thin fill inside the track.",
    "display": "How much of the arc's width the fill covers. Lower draws a thin fill inside the track.",
    "context": "",
@@ -20501,24 +22975,24 @@
    "budget": 160
   },
   {
-   "key": "Tint with my colour",
-   "display": "Tint with my colour",
+   "key": "Tint colours the picture with the colour this part has without a skin.",
+   "display": "Tint colours the picture with the colour this part has without a skin.",
    "context": "",
    "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
+   "tooltip": true,
+   "budget": 160
+  },
+  {
+   "key": "Tint colours the picture with the colour this part has without a skin, so low health and downed still show.",
+   "display": "Tint colours the picture with the colour this part has without a skin, so low health and downed still show.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160
   },
   {
    "key": "Leave room for a rim",
    "display": "Leave room for a rim",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Spin",
-   "display": "Spin",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -20533,6 +23007,30 @@
    "budget": 160
   },
   {
+   "key": "Tint with my colour",
+   "display": "Tint with my colour",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Motion",
+   "display": "Motion",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Spin",
+   "display": "Spin",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
    "key": "Turns it round and round. Several kinds of motion can be on at once.",
    "display": "Turns it round and round. Several kinds of motion can be on at once.",
    "context": "",
@@ -20543,14 +23041,6 @@
   {
    "key": "Wobble",
    "display": "Wobble",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Motion",
-   "display": "Motion",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -20597,12 +23087,63 @@
    "budget": 160
   },
   {
+   "key": "Bounce",
+   "display": "Bounce",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "NUMBERS",
+   "display": "NUMBERS",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Hops it up and back down to where it rests, and it squashes a little as it lands. Strength is a share of its height.",
+   "display": "Hops it up and back down to where it rests, and it squashes a little as it lands. Strength is a share of its height.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Unlock the UI to drag a number to any spot on its part. It moves with the part.",
+   "display": "Unlock the UI to drag a number to any spot on its part. It moves with the part.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160
+  },
+  {
    "key": "Grows and shrinks it like a heartbeat. Strength is how much its size changes.",
    "display": "Grows and shrinks it like a heartbeat. Strength is how much its size changes.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
    "budget": 160
+  },
+  {
+   "key": "Fills the panel with this colour, under the background picture if there is one. Its opacity affects only the colour, never the picture.",
+   "display": "Fills the panel with this colour, under the background picture if there is one. Its opacity affects only the colour, never the picture.",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Number size",
+   "display": "Number size",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
   },
   {
    "key": "Nothing moves yet: turn on a motion, or play the sheet's cells.",
@@ -20623,8 +23164,8 @@
    "new": true
   },
   {
-   "key": "NUMBERS",
-   "display": "NUMBERS",
+   "key": "Panel mask",
+   "display": "Panel mask",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -20640,8 +23181,8 @@
    "new": true
   },
   {
-   "key": "Unlock the UI to drag a number to any spot on its part. It moves with the part.",
-   "display": "Unlock the UI to drag a number to any spot on its part. It moves with the part.",
+   "key": "Fills the strip with this colour, under the background picture if there is one. Its opacity sets how strong it is.",
+   "display": "Fills the strip with this colour, under the background picture if there is one. Its opacity sets how strong it is.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
@@ -20657,13 +23198,12 @@
    "new": true
   },
   {
-   "key": "Fills the panel with this colour, under the background picture if there is one. Its opacity affects only the colour, never the picture.",
-   "display": "Fills the panel with this colour, under the background picture if there is one. Its opacity affects only the colour, never the picture.",
+   "key": "Strip mask",
+   "display": "Strip mask",
    "context": "",
    "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160,
-   "new": true
+   "tooltip": false,
+   "budget": 0
   },
   {
    "key": "Plays the motions and the cells a set number of times, then pauses for a random time.",
@@ -20675,16 +23215,8 @@
    "new": true
   },
   {
-   "key": "Panel mask",
-   "display": "Panel mask",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Number size",
-   "display": "Number size",
+   "key": "Set corner rounding",
+   "display": "Set corner rounding",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -20700,20 +23232,12 @@
    "new": true
   },
   {
-   "key": "Fills the strip with this colour, under the background picture if there is one. Its opacity sets how strong it is.",
-   "display": "Fills the strip with this colour, under the background picture if there is one. Its opacity sets how strong it is.",
+   "key": "Off, it has its usual corners. A frame picture keeps its own.",
+   "display": "Off, it has its usual corners. A frame picture keeps its own.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
    "budget": 160
-  },
-  {
-   "key": "Strip mask",
-   "display": "Strip mask",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
   },
   {
    "key": "Shortest pause",
@@ -20725,6 +23249,14 @@
    "new": true
   },
   {
+   "key": "Corner rounding",
+   "display": "Corner rounding",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
    "key": "Longest pause",
    "display": "Longest pause",
    "context": "",
@@ -20732,30 +23264,6 @@
    "tooltip": false,
    "budget": 0,
    "new": true
-  },
-  {
-   "key": "Set corner rounding",
-   "display": "Set corner rounding",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Off, it has its usual corners. A frame picture keeps its own.",
-   "display": "Off, it has its usual corners. A frame picture keeps its own.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": true,
-   "budget": 160
-  },
-  {
-   "key": "Corner rounding",
-   "display": "Corner rounding",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
   },
   {
    "key": "Set content padding",
@@ -21550,6 +24058,42 @@
    "budget": 0
   },
   {
+   "key": "Blocked player has joined your squad",
+   "display": "Blocked player has joined your squad",
+   "context": "",
+   "section": "Social Notices",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Blocked player has joined your party",
+   "display": "Blocked player has joined your party",
+   "context": "",
+   "section": "Social Notices",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Friend has joined your squad",
+   "display": "Friend has joined your squad",
+   "context": "",
+   "section": "Social Notices",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Friend has joined your party",
+   "display": "Friend has joined your party",
+   "context": "",
+   "section": "Social Notices",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "Place novelty buttons freely",
    "display": "Place novelty buttons freely",
    "context": "",
@@ -21770,6 +24314,15 @@
    "section": "Squad Frames",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "On the block list.",
+   "display": "On the block list.",
+   "context": "",
+   "section": "Squad Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "Contact: %s",
@@ -22613,6 +25166,15 @@
    "section": "User Themes",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "%s (from the bundle %s)",
+   "display": "%s (from the bundle %s)",
+   "context": "",
+   "section": "User Themes",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "This theme no longer exists.",
