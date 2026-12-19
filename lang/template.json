@@ -1312,15 +1312,6 @@
    "new": true
   },
   {
-   "key": "Always",
-   "display": "Always",
-   "context": "",
-   "section": "Settings > Layouts",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
    "key": "Never",
    "display": "Never",
    "context": "",
@@ -12640,6 +12631,15 @@
    "budget": 0
   },
   {
+   "key": "(x%u)",
+   "display": "(x%u)",
+   "context": "",
+   "section": "Chat",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": " each)",
    "display": " each)",
    "context": "",
@@ -12915,6 +12915,33 @@
    "section": "Chat Window",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "Hide This Message",
+   "display": "Hide This Message",
+   "context": "",
+   "section": "Chat Window",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Until the Game Closes",
+   "display": "Until the Game Closes",
+   "context": "",
+   "section": "Chat Window",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Always",
+   "display": "Always",
+   "context": "",
+   "section": "Chat Window",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "Name",
@@ -19618,6 +19645,69 @@
    "budget": 160
   },
   {
+   "key": "GAME MESSAGES",
+   "display": "GAME MESSAGES",
+   "context": "",
+   "section": "Settings > Chat",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Combine repeated game messages",
+   "display": "Combine repeated game messages",
+   "context": "",
+   "section": "Settings > Chat",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "The same game message within 10 seconds becomes one line with a count. Chat from players is never combined.",
+   "display": "The same game message within 10 seconds becomes one line with a count. Chat from players is never combined.",
+   "context": "",
+   "section": "Settings > Chat",
+   "tooltip": true,
+   "budget": 160,
+   "new": true
+  },
+  {
+   "key": "Hidden messages",
+   "display": "Hidden messages",
+   "context": "",
+   "section": "Settings > Chat",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "None. Right-click a game message in chat to hide it.",
+   "display": "None. Right-click a game message in chat to hide it.",
+   "context": "",
+   "section": "Settings > Chat",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Show Again",
+   "display": "Show Again",
+   "context": "",
+   "section": "Settings > Chat",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "Hidden until the game closes",
+   "display": "Hidden until the game closes",
+   "context": "",
+   "section": "Settings > Chat",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "PARTY / SQUAD",
    "display": "PARTY / SQUAD",
    "context": "",
@@ -20369,8 +20459,8 @@
    "budget": 0
   },
   {
-   "key": "colour color channel system messages feedback whisper say map party squad broadcast team guild emote contacts npc combat error notifications item pickups self pve pvp wvw native game default reset|search keyword",
-   "display": "colour color channel system messages feedback whisper say map party squad broadcast team guild emote contacts npc combat error notifications item pickups self pve pvp wvw native game default reset",
+   "key": "spam repeat repeated duplicate mute hide hidden unhide message messages|search keyword",
+   "display": "spam repeat repeated duplicate mute hide hidden unhide message messages",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -20384,6 +20474,15 @@
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
+  },
+  {
+   "key": "colour color channel system messages feedback whisper say map party squad broadcast team guild emote contacts npc combat error notifications item pickups self pve pvp wvw native game default reset|search keyword",
+   "display": "colour color channel system messages feedback whisper say map party squad broadcast team guild emote contacts npc combat error notifications item pickups self pve pvp wvw native game default reset",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "buff buffs boon condition condi aura duration|search keyword",
@@ -20419,23 +20518,6 @@
    "new": true
   },
   {
-   "key": "class mechanic orb liquid malice shadow force shades cartridges|search keyword",
-   "display": "class mechanic orb liquid malice shadow force shades cartridges",
-   "context": "search keyword",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
-   "key": "skillbar skills weapon utility elite mount|search keyword",
-   "display": "skillbar skills weapon utility elite mount",
-   "context": "search keyword",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
    "key": "Copy from",
    "display": "Copy from",
    "context": "",
@@ -20452,6 +20534,15 @@
    "budget": 0
   },
   {
+   "key": "class mechanic orb liquid malice shadow force shades cartridges|search keyword",
+   "display": "class mechanic orb liquid malice shadow force shades cartridges",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "Shows this fill level while this tab is open, so a look can be checked without earning experience.",
    "display": "Shows this fill level while this tab is open, so a look can be checked without earning experience.",
    "context": "",
@@ -20463,6 +20554,14 @@
    "key": "No such effect.",
    "display": "No such effect.",
    "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "skillbar skills weapon utility elite mount|search keyword",
+   "display": "skillbar skills weapon utility elite mount",
+   "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
@@ -20493,24 +20592,6 @@
    "budget": 0
   },
   {
-   "key": "own buttons split separate one click chair instrument tonic toy|search keyword",
-   "display": "own buttons split separate one click chair instrument tonic toy",
-   "context": "search keyword",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
-   "key": "own buttons split separate one click raptor griffon skyscale|search keyword",
-   "display": "own buttons split separate one click raptor griffon skyscale",
-   "context": "search keyword",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
    "key": "The Native marker keeps the game's colours.",
    "display": "The Native marker keeps the game's colours.",
    "context": "",
@@ -20529,8 +20610,8 @@
    "new": true
   },
   {
-   "key": "own buttons split separate one click skiff fishing waypoint|search keyword",
-   "display": "own buttons split separate one click skiff fishing waypoint",
+   "key": "own buttons split separate one click chair instrument tonic toy|search keyword",
+   "display": "own buttons split separate one click chair instrument tonic toy",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -20538,12 +20619,22 @@
    "new": true
   },
   {
-   "key": "width|search keyword",
-   "display": "width",
+   "key": "own buttons split separate one click raptor griffon skyscale|search keyword",
+   "display": "own buttons split separate one click raptor griffon skyscale",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "own buttons split separate one click skiff fishing waypoint|search keyword",
+   "display": "own buttons split separate one click skiff fishing waypoint",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "Make My Own Theme",
@@ -20554,13 +20645,12 @@
    "budget": 0
   },
   {
-   "key": "round rounded square squircle circle shape bank|search keyword",
-   "display": "round rounded square squircle circle shape bank",
+   "key": "width|search keyword",
+   "display": "width",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Set marker colour",
@@ -20577,6 +20667,15 @@
    "section": "Settings > shared labels",
    "tooltip": true,
    "budget": 160
+  },
+  {
+   "key": "round rounded square squircle circle shape bank|search keyword",
+   "display": "round rounded square squircle circle shape bank",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
   },
   {
    "key": "IN SETTINGS",
@@ -20605,6 +20704,15 @@
    "budget": 0
   },
   {
+   "key": "Game picture %u",
+   "display": "Game picture %u",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "alacrity cooldown fast|search keyword",
    "display": "alacrity cooldown fast",
    "context": "search keyword",
@@ -20619,15 +20727,6 @@
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
-  },
-  {
-   "key": "Game picture %u",
-   "display": "Game picture %u",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
   },
   {
    "key": "sort|search keyword",
@@ -20690,26 +20789,18 @@
    "budget": 0
   },
   {
-   "key": "image picture png jpg art frame background overlay controller custom artwork pictures images in front behind order stack z-order depth|search keyword",
-   "display": "image picture png jpg art frame background overlay controller custom artwork pictures images in front behind order stack z-order depth",
-   "context": "search keyword",
+   "key": "Replace Rules",
+   "display": "Replace Rules",
+   "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0,
    "new": true
   },
   {
-   "key": "hotbar skillbar native game mount backdrop|search keyword",
-   "display": "hotbar skillbar native game mount backdrop",
+   "key": "image picture png jpg art frame background overlay controller custom artwork pictures images in front behind order stack z-order depth|search keyword",
+   "display": "image picture png jpg art frame background overlay controller custom artwork pictures images in front behind order stack z-order depth",
    "context": "search keyword",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "Replace Rules",
-   "display": "Replace Rules",
-   "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0,
@@ -20724,8 +20815,8 @@
    "budget": 0
   },
   {
-   "key": "rotate turn mirror|search keyword",
-   "display": "rotate turn mirror",
+   "key": "hotbar skillbar native game mount backdrop|search keyword",
+   "display": "hotbar skillbar native game mount backdrop",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -20757,14 +20848,6 @@
    "new": true
   },
   {
-   "key": "behind front back order depth|search keyword",
-   "display": "behind front back order depth",
-   "context": "search keyword",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
    "key": "This picture is larger than 512 x 512 pixels. Make it smaller in an image editor.",
    "display": "This picture is larger than 512 x 512 pixels. Make it smaller in an image editor.",
    "context": "",
@@ -20782,16 +20865,16 @@
    "new": true
   },
   {
-   "key": "atlas cells tiles frames animation|search keyword",
-   "display": "atlas cells tiles frames animation",
+   "key": "rotate turn mirror|search keyword",
+   "display": "rotate turn mirror",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
   },
   {
-   "key": "stretch warp squash proportions|search keyword",
-   "display": "stretch warp squash proportions",
+   "key": "behind front back order depth|search keyword",
+   "display": "behind front back order depth",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -20806,16 +20889,16 @@
    "budget": 160
   },
   {
-   "key": "status bar tray strip widgets|search keyword",
-   "display": "status bar tray strip widgets",
+   "key": "atlas cells tiles frames animation|search keyword",
+   "display": "atlas cells tiles frames animation",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
   },
   {
-   "key": "order arrange sort|search keyword",
-   "display": "order arrange sort",
+   "key": "stretch warp squash proportions|search keyword",
+   "display": "stretch warp squash proportions",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -20838,8 +20921,8 @@
    "budget": 0
   },
   {
-   "key": "exp level mastery orb dial|search keyword",
-   "display": "exp level mastery orb dial",
+   "key": "status bar tray strip widgets|search keyword",
+   "display": "status bar tray strip widgets",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -20863,16 +20946,16 @@
    "budget": 0
   },
   {
-   "key": "toast popup alert reward banner|search keyword",
-   "display": "toast popup alert reward banner",
+   "key": "order arrange sort|search keyword",
+   "display": "order arrange sort",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
   },
   {
-   "key": "event meta heart objective daily achievement mastery collection|search keyword",
-   "display": "event meta heart objective daily achievement mastery collection",
+   "key": "exp level mastery orb dial|search keyword",
+   "display": "exp level mastery orb dial",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -20896,6 +20979,22 @@
    "budget": 0
   },
   {
+   "key": "toast popup alert reward banner|search keyword",
+   "display": "toast popup alert reward banner",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "event meta heart objective daily achievement mastery collection|search keyword",
+   "display": "event meta heart objective daily achievement mastery collection",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
    "key": "food utility sharpening reminder buff expiry|search keyword",
    "display": "food utility sharpening reminder buff expiry",
    "context": "search keyword",
@@ -20912,14 +21011,6 @@
    "budget": 0
   },
   {
-   "key": "casting channel interrupt timer|search keyword",
-   "display": "casting channel interrupt timer",
-   "context": "search keyword",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
    "key": "Off, the line uses the theme's accent colour.",
    "display": "Off, the line uses the theme's accent colour.",
    "context": "",
@@ -20928,17 +21019,8 @@
    "budget": 160
   },
   {
-   "key": "malice shadow force charge detach|search keyword",
-   "display": "malice shadow force charge detach",
-   "context": "search keyword",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0,
-   "new": true
-  },
-  {
-   "key": "initiative life force virtue attunement adrenaline|search keyword",
-   "display": "initiative life force virtue attunement adrenaline",
+   "key": "casting channel interrupt timer|search keyword",
+   "display": "casting channel interrupt timer",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -20954,8 +21036,17 @@
    "new": true
   },
   {
-   "key": "dialogue dialog npc talk speech vendor|search keyword",
-   "display": "dialogue dialog npc talk speech vendor",
+   "key": "malice shadow force charge detach|search keyword",
+   "display": "malice shadow force charge detach",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "initiative life force virtue attunement adrenaline|search keyword",
+   "display": "initiative life force virtue attunement adrenaline",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -20979,16 +21070,8 @@
    "budget": 0
   },
   {
-   "key": "enemy mob boss breakbar defiance health|search keyword",
-   "display": "enemy mob boss breakbar defiance health",
-   "context": "search keyword",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
-   "key": "split separate pieces|search keyword",
-   "display": "split separate pieces",
+   "key": "dialogue dialog npc talk speech vendor|search keyword",
+   "display": "dialogue dialog npc talk speech vendor",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -21003,9 +21086,25 @@
    "budget": 0
   },
   {
+   "key": "enemy mob boss breakbar defiance health|search keyword",
+   "display": "enemy mob boss breakbar defiance health",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
    "key": "Set underline colour",
    "display": "Set underline colour",
    "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "split separate pieces|search keyword",
+   "display": "split separate pieces",
+   "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
@@ -21035,14 +21134,6 @@
    "budget": 0
   },
   {
-   "key": "preview animation fade slide colour|search keyword",
-   "display": "preview animation fade slide colour",
-   "context": "search keyword",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
    "key": "Copy as My Theme",
    "display": "Copy as My Theme",
    "context": "",
@@ -21050,14 +21141,6 @@
    "tooltip": false,
    "budget": 0,
    "new": true
-  },
-  {
-   "key": "move resize unlock reset position preset|search keyword",
-   "display": "move resize unlock reset position preset",
-   "context": "search keyword",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
   },
   {
    "key": "Off, the underline is red.",
@@ -21068,13 +21151,20 @@
    "budget": 160
   },
   {
-   "key": "google typeface|search keyword",
-   "display": "google typeface",
+   "key": "preview animation fade slide colour|search keyword",
+   "display": "preview animation fade slide colour",
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
+  },
+  {
+   "key": "move resize unlock reset position preset|search keyword",
+   "display": "move resize unlock reset position preset",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
   },
   {
    "key": "Copies this theme into a new theme to recolour, and opens it in the editor. If this layout uses it, the layout switches to the copy.",
@@ -21086,9 +21176,26 @@
    "new": true
   },
   {
+   "key": "google typeface|search keyword",
+   "display": "google typeface",
+   "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
    "key": "language scale theme keybind hotkey colour color hotbar slot bar corner radius rounded square circle shape|search keyword",
    "display": "language scale theme keybind hotkey colour color hotbar slot bar corner radius rounded square circle shape",
    "context": "search keyword",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Rules for",
+   "display": "Rules for",
+   "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
@@ -21110,16 +21217,24 @@
    "budget": 0
   },
   {
-   "key": "Rules for",
-   "display": "Rules for",
+   "key": "The theme for all layouts goes back to the default, and layouts using this theme follow it. This cannot be undone.",
+   "display": "The theme for all layouts goes back to the default, and layouts using this theme follow it. This cannot be undone.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
    "budget": 0
   },
   {
-   "key": "The theme for all layouts goes back to the default, and layouts using this theme follow it. This cannot be undone.",
-   "display": "The theme for all layouts goes back to the default, and layouts using this theme follow it. This cannot be undone.",
+   "key": "Set slower recharge colour",
+   "display": "Set slower recharge colour",
+   "context": "",
+   "section": "Settings > shared labels",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Layouts using this theme go back to the theme for all layouts. This cannot be undone.",
+   "display": "Layouts using this theme go back to the theme for all layouts. This cannot be undone.",
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
@@ -21135,14 +21250,6 @@
    "new": true
   },
   {
-   "key": "Set slower recharge colour",
-   "display": "Set slower recharge colour",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
-  },
-  {
    "key": "icon picture sprite sheet hover game menu contacts hero inventory mail guild wvw pvp wizard vault hall monuments black lion trading|search keyword",
    "display": "icon picture sprite sheet hover game menu contacts hero inventory mail guild wvw pvp wizard vault hall monuments black lion trading",
    "context": "search keyword",
@@ -21150,14 +21257,6 @@
    "tooltip": false,
    "budget": 0,
    "new": true
-  },
-  {
-   "key": "Layouts using this theme go back to the theme for all layouts. This cannot be undone.",
-   "display": "Layouts using this theme go back to the theme for all layouts. This cannot be undone.",
-   "context": "",
-   "section": "Settings > shared labels",
-   "tooltip": false,
-   "budget": 0
   },
   {
    "key": "typeface text size ttf|search keyword",
@@ -24318,6 +24417,15 @@
   {
    "key": "On the block list.",
    "display": "On the block list.",
+   "context": "",
+   "section": "Squad Frames",
+   "tooltip": false,
+   "budget": 0,
+   "new": true
+  },
+  {
+   "key": "On the block list: %s",
+   "display": "On the block list: %s",
    "context": "",
    "section": "Squad Frames",
    "tooltip": false,
