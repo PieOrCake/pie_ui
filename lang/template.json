@@ -1,7 +1,7 @@
 {
  "sinceRelease": {
-  "version": "1.2.0.0",
-  "recorded": "2026-11-28"
+  "version": "1.3.0.0",
+  "recorded": "2026-12-20"
  },
  "strings": [
   {
@@ -514,8 +514,7 @@
    "context": "",
    "section": "Settings > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "TIME",
@@ -523,8 +522,7 @@
    "context": "",
    "section": "Settings > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Local",
@@ -532,8 +530,7 @@
    "context": "",
    "section": "Settings > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Server",
@@ -541,8 +538,7 @@
    "context": "",
    "section": "Settings > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Tyrian",
@@ -550,8 +546,7 @@
    "context": "",
    "section": "Settings > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "HOUR FORMAT",
@@ -559,8 +554,7 @@
    "context": "",
    "section": "Settings > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Show seconds",
@@ -568,8 +562,7 @@
    "context": "",
    "section": "Settings > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Show the time of day",
@@ -577,8 +570,7 @@
    "context": "",
    "section": "Settings > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Adds the game's word for the time of day, such as Dusk.",
@@ -586,8 +578,7 @@
    "context": "",
    "section": "Settings > General",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Set Out of combat to 0 to hide the clock while idle. Unlock the UI (General) to drag and resize it.",
@@ -595,8 +586,7 @@
    "context": "",
    "section": "Settings > General",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "No title",
@@ -1116,8 +1106,7 @@
    "context": "",
    "section": "Settings > Layouts",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Your changes to this layout will be lost.",
@@ -1213,8 +1202,7 @@
    "context": "",
    "section": "Settings > Layouts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Remove this bundle? This cannot be undone.",
@@ -1222,8 +1210,7 @@
    "context": "",
    "section": "Settings > Layouts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Layouts deleted with it:",
@@ -1231,8 +1218,7 @@
    "context": "",
    "section": "Settings > Layouts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Layouts kept without its pictures and sounds:",
@@ -1240,8 +1226,7 @@
    "context": "",
    "section": "Settings > Layouts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Layouts that keep their positions and use plain skins:",
@@ -1249,8 +1234,7 @@
    "context": "",
    "section": "Settings > Layouts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Layouts that keep its theme as a copy in My Themes:",
@@ -1258,8 +1242,7 @@
    "context": "",
    "section": "Settings > Layouts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "INSTALL A BUNDLE",
@@ -1299,8 +1282,7 @@
    "context": "",
    "section": "Settings > Layouts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Ask first",
@@ -1308,8 +1290,7 @@
    "context": "",
    "section": "Settings > Layouts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Never",
@@ -1317,8 +1298,7 @@
    "context": "",
    "section": "Settings > Layouts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Some layouts use fonts from the Google Fonts collection on GitHub. Until one is downloaded, the default font is used.",
@@ -1326,8 +1306,7 @@
    "context": "",
    "section": "Settings > Layouts",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Installed the skin pack \"%s\".",
@@ -1463,8 +1442,7 @@
    "context": "",
    "section": "Settings > Layouts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "The Native layout cannot be changed.",
@@ -1552,8 +1530,7 @@
    "context": "",
    "section": "Settings > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Place second resource separately",
@@ -1561,8 +1538,7 @@
    "context": "",
    "section": "Settings > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "The second resource is drawn inside the main shape. Give it a shape of its own in the Layout Designer.",
@@ -1570,8 +1546,7 @@
    "context": "",
    "section": "Settings > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Draws the second resource as its own element, placed when the UI is unlocked.",
@@ -1579,8 +1554,7 @@
    "context": "",
    "section": "Settings > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Show profession bar (F1-F5)",
@@ -1596,8 +1570,7 @@
    "context": "",
    "section": "Settings > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Centre profession bar",
@@ -1685,8 +1658,7 @@
    "context": "",
    "section": "Settings > Menu Bar",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Enable interact prompt",
@@ -1782,8 +1754,7 @@
    "context": "",
    "section": "Settings > Interact Prompt",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Chest protection",
@@ -2079,8 +2050,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Colour context menu items",
@@ -2120,8 +2090,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Digital",
@@ -2129,8 +2098,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Analog",
@@ -2138,8 +2106,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Seven-segment",
@@ -2147,8 +2114,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Flip cards",
@@ -2156,8 +2122,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Off, the time is white.",
@@ -2165,8 +2130,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "clock.digital.background",
@@ -2174,8 +2138,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Tint with the text colour",
@@ -2183,8 +2146,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "clock.digital.frame",
@@ -2192,8 +2154,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "ANALOG",
@@ -2201,8 +2162,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Face colour",
@@ -2210,8 +2170,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Tick colour",
@@ -2219,8 +2178,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Hour hand colour",
@@ -2228,8 +2186,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Minute hand colour",
@@ -2237,8 +2194,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Second hand colour",
@@ -2246,8 +2202,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Show numbers",
@@ -2263,8 +2218,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Smooth second hand",
@@ -2272,8 +2226,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Draw each hand the size of the whole face, pointing to 12. The clock turns it about the centre.",
@@ -2281,8 +2234,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "clock.analog.face",
@@ -2290,8 +2242,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Face",
@@ -2299,8 +2250,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Tint with the face colour",
@@ -2308,8 +2258,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "clock.analog.hour",
@@ -2317,8 +2266,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Hour hand",
@@ -2326,8 +2274,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Tint with the hour hand colour",
@@ -2335,8 +2282,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "clock.analog.minute",
@@ -2344,8 +2290,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Minute hand",
@@ -2353,8 +2298,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Tint with the minute hand colour",
@@ -2362,8 +2306,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "clock.analog.second",
@@ -2371,8 +2314,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Second hand",
@@ -2380,8 +2322,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Tint with the second hand colour",
@@ -2389,8 +2330,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "clock.analog.cap",
@@ -2398,8 +2338,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Centre cap",
@@ -2407,8 +2346,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Tint with the hand colour",
@@ -2416,8 +2354,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "clock.analog.frame",
@@ -2425,8 +2362,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Tint with the tick colour",
@@ -2434,8 +2370,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "SEVEN-SEGMENT",
@@ -2443,8 +2378,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Show unlit segments",
@@ -2452,8 +2386,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Digits come from one sprite sheet: 0 to 9, then the colon, then an unlit 8.",
@@ -2461,8 +2394,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "clock.segment.background",
@@ -2470,8 +2402,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "clock.segment.digits",
@@ -2479,8 +2410,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Digits",
@@ -2488,8 +2418,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "FLIP CARDS",
@@ -2497,8 +2426,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Card colour",
@@ -2506,8 +2434,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Animate flips",
@@ -2515,8 +2442,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Digits come from one sprite sheet: 0 to 9, then the colon. The card picture folds in half as it flips.",
@@ -2524,8 +2450,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "clock.flip.background",
@@ -2533,8 +2458,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Tint with the card colour",
@@ -2542,8 +2466,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "clock.flip.card",
@@ -2551,8 +2474,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Card",
@@ -2560,8 +2482,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "clock.flip.digits",
@@ -2569,8 +2490,7 @@
    "context": "",
    "section": "Layout Designer > General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "MY THEMES",
@@ -2626,8 +2546,7 @@
    "context": "",
    "section": "Layout Designer > Fonts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "A .ttf in the fonts folder stays on this computer. A Google font travels with shared layouts and bundles.",
@@ -2635,8 +2554,7 @@
    "context": "",
    "section": "Layout Designer > Fonts",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Google Fonts...",
@@ -2644,8 +2562,7 @@
    "context": "",
    "section": "Layout Designer > Fonts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Font name",
@@ -2653,8 +2570,7 @@
    "context": "",
    "section": "Layout Designer > Fonts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "The font's name as the Google Fonts collection spells it, for example Tangerine or Great Vibes.",
@@ -2662,8 +2578,7 @@
    "context": "",
    "section": "Layout Designer > Fonts",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Downloaded.",
@@ -2671,8 +2586,7 @@
    "context": "",
    "section": "Layout Designer > Fonts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Downloading...",
@@ -2680,8 +2594,7 @@
    "context": "",
    "section": "Layout Designer > Fonts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Could not be downloaded. Check the spelling of the name and the internet connection.",
@@ -2689,8 +2602,7 @@
    "context": "",
    "section": "Layout Designer > Fonts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Try Again",
@@ -2698,8 +2610,7 @@
    "context": "",
    "section": "Layout Designer > Fonts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Not downloaded yet.",
@@ -2707,8 +2618,7 @@
    "context": "",
    "section": "Layout Designer > Fonts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Download",
@@ -2716,8 +2626,7 @@
    "context": "",
    "section": "Layout Designer > Fonts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Size",
@@ -2885,8 +2794,7 @@
    "context": "",
    "section": "Layout Designer > Fonts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "TOOLTIPS",
@@ -2894,8 +2802,7 @@
    "context": "",
    "section": "Layout Designer > Fonts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Each tooltip uses the font of the element it belongs to, unless one font is set here.",
@@ -2903,8 +2810,7 @@
    "context": "",
    "section": "Layout Designer > Fonts",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "One font for every tooltip",
@@ -2912,8 +2818,7 @@
    "context": "",
    "section": "Layout Designer > Fonts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Layers",
@@ -2921,8 +2826,7 @@
    "context": "",
    "section": "Layout Designer > Layers",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "No more pictures can be added.",
@@ -2938,8 +2842,7 @@
    "context": "",
    "section": "Layout Designer > Layers",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "On the same layer, a picture covers an element.",
@@ -2947,8 +2850,7 @@
    "context": "",
    "section": "Layout Designer > Layers",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Click a picture to change this setting.",
@@ -3012,8 +2914,7 @@
    "context": "",
    "section": "Layout Designer > Layers",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Open Settings",
@@ -3373,8 +3274,7 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Native draws the game's own health orb, its barrier and low-health glow included.",
@@ -3382,8 +3282,7 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Already attached to health.",
@@ -3439,8 +3338,7 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Open Profession Resource Colours",
@@ -3448,8 +3346,7 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Enable Health & Vitals",
@@ -3569,8 +3466,7 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Show native rally banner",
@@ -3578,8 +3474,7 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "The portrait mask picture sets the shape.",
@@ -3603,8 +3498,31 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
+  },
+  {
+   "key": "Play the sheet once",
+   "display": "Play the sheet once",
+   "context": "",
+   "section": "Layout Designer > Health & Vitals",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Needs a picture that is a sprite sheet playing its cells.",
+   "display": "Needs a picture that is a sprite sheet playing its cells.",
+   "context": "",
+   "section": "Layout Designer > Health & Vitals",
+   "tooltip": false,
+   "budget": 0
+  },
+  {
+   "key": "Each time the window appears, the sheet plays once from its first cell. It then stays on its last cell.",
+   "display": "Each time the window appears, the sheet plays once from its first cell. It then stays on its last cell.",
+   "context": "",
+   "section": "Layout Designer > Health & Vitals",
+   "tooltip": true,
+   "budget": 160
   },
   {
    "key": "RALLY BANNER",
@@ -3612,8 +3530,7 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Banner picture",
@@ -3621,8 +3538,7 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "How long it shows",
@@ -3630,8 +3546,7 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Like the game",
@@ -3639,8 +3554,7 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Set time",
@@ -3648,8 +3562,7 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Play the sheet",
@@ -3657,8 +3570,7 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Needs a banner picture that is a sprite sheet playing its cells.",
@@ -3666,8 +3578,7 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Time shown",
@@ -3675,8 +3586,7 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "%.1f s|slider unit: seconds. Translate only the 's'",
@@ -3692,8 +3602,7 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Shows for %.1f s, as many whole plays as fit in %.0f s.",
@@ -3701,8 +3610,7 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Shows for %.1f s.",
@@ -3710,8 +3618,7 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Comes and goes with",
@@ -3719,8 +3626,7 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Wipe",
@@ -3728,8 +3634,7 @@
    "context": "",
    "section": "Layout Designer > Health & Vitals",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Cluster",
@@ -3825,8 +3730,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Each one ticked gets a button that uses it with one click. Place them in the Layout Designer.",
@@ -3834,8 +3738,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "The list appears once a character is loaded.",
@@ -3843,8 +3746,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Spacing",
@@ -3852,8 +3754,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Return Every Button",
@@ -3861,8 +3762,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "No button has left its bar.",
@@ -3870,8 +3770,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Every moved button goes back into the bar.",
@@ -3879,8 +3778,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "No own buttons are ticked in Settings > Hotbars.",
@@ -3888,8 +3786,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "MOUNT BUTTONS",
@@ -3897,8 +3794,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Off, the buttons move as one bar while the UI is unlocked. On, each one moves on its own.",
@@ -3906,8 +3802,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "NOVELTY BUTTONS",
@@ -3915,8 +3810,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "MASTERY BUTTONS",
@@ -3924,8 +3818,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "FREE PLACEMENT",
@@ -4109,8 +4002,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "The pet/mech keys are not shown.",
@@ -4118,8 +4010,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "The health strip along the pet keys.",
@@ -4127,8 +4018,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Show special action slot",
@@ -4192,8 +4082,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "A ready skill glows when it would damage the target's defiance bar, as in the game.",
@@ -4201,8 +4090,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "INTERACTION",
@@ -4362,8 +4250,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Show novelty selector",
@@ -4387,8 +4274,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Show mastery selector",
@@ -4412,8 +4298,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Skill activation animation",
@@ -4437,8 +4322,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Native greys a recharging skill under the game's dark sweep, as the game does. Pie UI draws the sweep in the theme's colour.",
@@ -4446,8 +4330,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Auto-attack marker",
@@ -4479,8 +4362,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "WEAPON GROUP",
@@ -4584,8 +4466,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Special action",
@@ -4593,8 +4474,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Weapon swap",
@@ -4602,8 +4482,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "SLOT PICTURES",
@@ -4611,8 +4490,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Every slot",
@@ -4620,8 +4498,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Skin for",
@@ -4629,8 +4506,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "A picture chosen for one kind of slot is drawn there instead of the one for every slot. Its frame or mask also sets that slot's shape.",
@@ -4638,8 +4514,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Uses the picture for every slot.",
@@ -4647,8 +4522,7 @@
    "context": "",
    "section": "Layout Designer > Hotbars",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot overlay",
@@ -4760,8 +4634,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Evoker (water familiar)",
@@ -4769,8 +4642,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Evoker (air familiar)",
@@ -4778,8 +4650,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Evoker (earth familiar)",
@@ -4787,8 +4658,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Preview as",
@@ -4796,8 +4666,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Shows the resource of this specialization while this tab is open, with made-up values.",
@@ -4805,8 +4674,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Uses the shape for all classes.",
@@ -4814,8 +4682,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Uses the shape for the whole profession.",
@@ -4823,8 +4690,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Start angle",
@@ -4832,8 +4698,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Degrees clockwise from straight up.",
@@ -4841,8 +4706,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Clockwise",
@@ -4850,8 +4714,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Spread",
@@ -4859,8 +4722,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "360 degrees is a full circle. Less draws a fan.",
@@ -4868,8 +4730,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Pip size",
@@ -4877,8 +4738,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Turn pips to face the centre",
@@ -4886,8 +4746,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Two staggered rows",
@@ -4895,8 +4754,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Pips alternate between two arcs, as the game staggers its initiative row. The radius is the middle between them.",
@@ -4904,8 +4762,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Automatic row gap",
@@ -4913,8 +4770,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Follows the pip size, as the game's zigzag.",
@@ -4922,8 +4778,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Row gap",
@@ -4931,8 +4786,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Centre picture over the pips",
@@ -4940,8 +4794,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Centre picture over the ring",
@@ -4949,8 +4802,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Tint the needle with the resource colour",
@@ -4958,8 +4810,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Marker distance",
@@ -4967,8 +4818,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "At 100%, the markers sit at the tip of the needle.",
@@ -4976,8 +4826,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Marker size",
@@ -4985,8 +4834,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Turn markers to face the centre",
@@ -4994,8 +4842,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Amount position",
@@ -5003,8 +4850,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "How far below the needle's pivot the amount sits, as a share of the dial's height.",
@@ -5012,8 +4858,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "The amount is off in Settings > Profession Resource.",
@@ -5021,8 +4866,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Uses the placement for all classes.",
@@ -5030,8 +4874,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Uses the placement for the whole profession.",
@@ -5039,8 +4882,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Placement",
@@ -5048,8 +4890,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Line",
@@ -5057,8 +4898,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Takes the placement chosen for a wider group of classes. With none, the arrows sit in a row above the resource, as the game's do.",
@@ -5066,8 +4906,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Automatic arrow size",
@@ -5075,8 +4914,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Sized from the resource's height, as the game's row.",
@@ -5084,8 +4922,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Arrow size",
@@ -5093,8 +4930,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "A share of half the resource's size: 100% reaches from its centre to its edge.",
@@ -5102,8 +4938,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Automatic position",
@@ -5111,8 +4946,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "A line is centred just above the resource, an arc on its centre. A turned line usually needs a position of its own.",
@@ -5120,8 +4954,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Across",
@@ -5137,8 +4970,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "A share of half the resource's size: 100% is the edge of a ring.",
@@ -5146,8 +4978,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Gap position",
@@ -5155,8 +4986,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Degrees clockwise from straight up. The regeneration arrows run clockwise from it.",
@@ -5164,8 +4994,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Degrees clockwise. At 0 the regeneration arrows are on the right, at -90 above.",
@@ -5173,8 +5002,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Gap",
@@ -5182,8 +5010,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "The space between the two sides, as a share of one arrow.",
@@ -5191,8 +5018,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "From one arrow's centre to the next, as a share of one arrow.",
@@ -5200,8 +5026,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Turn arrows to follow the path",
@@ -5209,8 +5034,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Hide unlit arrows",
@@ -5218,8 +5042,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Takes the placement chosen for a wider group of classes. With none, the badge sits just right of the resource, as the game's does.",
@@ -5227,8 +5050,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Automatic badge size",
@@ -5236,8 +5058,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Half again the resource's height, as the game's badge.",
@@ -5245,8 +5066,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Badge size",
@@ -5254,8 +5074,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Just right of the resource, centred on its height.",
@@ -5263,8 +5082,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "The Native artwork draws its own number. Choose a badge picture or the Pie UI artwork to place it.",
@@ -5272,8 +5090,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Automatic number size",
@@ -5281,8 +5098,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "The number grows and shrinks with the badge.",
@@ -5290,8 +5106,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "A share of the badge's side.",
@@ -5299,8 +5114,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Number across",
@@ -5308,8 +5122,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "From the badge's centre, as a share of its side.",
@@ -5317,8 +5130,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Number down",
@@ -5326,8 +5138,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Takes the placement chosen for a wider group of classes. With none, the two attunements share one strip, newest on the left.",
@@ -5335,8 +5146,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Newest attunement",
@@ -5344,8 +5154,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Older attunement",
@@ -5353,8 +5162,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Its half of the strip: the newest on the left, the older on the right.",
@@ -5362,8 +5170,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "From the resource's centre, as a share of half its shorter side.",
@@ -5371,8 +5178,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Automatic size",
@@ -5380,8 +5186,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "As tall as the strip, as wide as half of it.",
@@ -5389,8 +5194,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Its height, as a share of half the resource's shorter side. Its width keeps a half's shape.",
@@ -5398,8 +5202,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Opacity",
@@ -5415,8 +5218,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Automatic marker size",
@@ -5424,8 +5226,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Sized from the resource, as the game's markers.",
@@ -5433,8 +5234,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "One marker's height, as a share of half the resource's size.",
@@ -5442,8 +5242,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "A line is centred where the game's markers are, an arc on the resource's centre.",
@@ -5451,8 +5250,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Middle position",
@@ -5460,8 +5258,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Degrees clockwise from straight up. The row runs clockwise through it.",
@@ -5469,8 +5266,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Degrees clockwise. At 0 the row runs left to right, at 90 top to bottom.",
@@ -5478,8 +5274,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "The game's spacing for this class.",
@@ -5487,8 +5282,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "From one marker's centre to the next, as a share of one marker's height.",
@@ -5496,8 +5290,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Turn markers to follow the path",
@@ -5505,8 +5298,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Put PNG or JPG pictures in addons/PieUI/images, then choose one for any part below. Each class and specialization can have its own.",
@@ -5514,8 +5306,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "All classes",
@@ -5523,8 +5314,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Core specialization",
@@ -5532,8 +5322,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "A specialization's pictures and shape come first, then the profession's, then the ones for all classes.",
@@ -5541,8 +5330,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Draw as",
@@ -5550,8 +5338,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Bar",
@@ -5559,8 +5346,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Row of pips",
@@ -5568,8 +5354,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Ring of pips",
@@ -5577,8 +5362,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Ring",
@@ -5586,8 +5370,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Gauge",
@@ -5595,8 +5378,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Takes the shape chosen for a wider group of classes. With none, Thief shows pips and every other class a bar.",
@@ -5604,8 +5386,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Uses the picture for all classes.",
@@ -5613,8 +5394,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Uses the picture for the whole profession.",
@@ -5622,8 +5402,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Tint with the resource colour",
@@ -5631,8 +5410,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "ATTUNEMENTS",
@@ -5640,8 +5418,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Attunements show with the Pie UI artwork, or once an attunement has a picture.",
@@ -5649,8 +5426,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Fire",
@@ -5658,8 +5434,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Water",
@@ -5667,8 +5442,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Air",
@@ -5676,8 +5450,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Earth",
@@ -5685,8 +5458,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "PIPS",
@@ -5694,8 +5466,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Unlit pip",
@@ -5703,8 +5474,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Lit pip",
@@ -5712,8 +5482,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "GAUGE MARKERS",
@@ -5721,8 +5490,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Unlit marker",
@@ -5730,8 +5498,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Lit marker",
@@ -5739,8 +5506,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "RING",
@@ -5748,8 +5514,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "BAR",
@@ -5757,8 +5522,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Dividers",
@@ -5766,8 +5530,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "SECOND RESOURCE",
@@ -5775,8 +5538,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Inner ring",
@@ -5784,8 +5546,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Second needle",
@@ -5793,8 +5554,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Takes the shape chosen for a wider group of classes. With none, a bar.",
@@ -5802,8 +5562,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "MARKERS",
@@ -5811,8 +5570,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "BADGE",
@@ -5820,8 +5578,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "ARROWS",
@@ -5829,8 +5586,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Shown with the Pie UI artwork, or when this class's bar or pips have pictures.",
@@ -5838,8 +5594,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Unlit regeneration arrow",
@@ -5847,8 +5602,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Regeneration arrow",
@@ -5856,8 +5610,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Regeneration arrow tip",
@@ -5865,8 +5618,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Unlit drain arrow",
@@ -5874,8 +5626,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Drain arrow",
@@ -5883,8 +5634,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Drain arrow tip",
@@ -5892,8 +5642,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "A tip picture is drawn in place of the outermost lit arrow, as the game does.",
@@ -5901,8 +5650,7 @@
    "context": "",
    "section": "Layout Designer > Profession Resource",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Put PNG or JPG pictures in addons/PieUI/images, then choose one for any part below. The reticle curve and each bar orientation keep their own skin.",
@@ -6190,8 +5938,7 @@
    "context": "",
    "section": "Layout Designer > Cast Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "COLOUR",
@@ -6615,8 +6362,7 @@
    "context": "",
    "section": "Layout Designer > Target",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "This health style has no fill to ride, so the barrier is not drawn. Choose Own part to show it.",
@@ -6632,8 +6378,7 @@
    "context": "",
    "section": "Layout Designer > Target",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Show icon",
@@ -6641,8 +6386,7 @@
    "context": "",
    "section": "Layout Designer > Target",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Unlock the UI to drag the icon to any spot near the defiance part. Hovering the part shows the game's defiance tooltip, with or without the icon.",
@@ -6650,8 +6394,7 @@
    "context": "",
    "section": "Layout Designer > Target",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Reset Icon Position",
@@ -6659,8 +6402,7 @@
    "context": "",
    "section": "Layout Designer > Target",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "The icon is already in the game's spot.",
@@ -6668,8 +6410,7 @@
    "context": "",
    "section": "Layout Designer > Target",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Enable Target Frame",
@@ -6837,8 +6578,7 @@
    "context": "",
    "section": "Layout Designer > Target",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "The game's icon at the left of the defiance bar. Hovering the bar shows the game's defiance tooltip either way.",
@@ -6846,8 +6586,7 @@
    "context": "",
    "section": "Layout Designer > Target",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "The portrait mask picture in Skin sets the shape.",
@@ -7919,8 +7658,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Highlight my target",
@@ -7952,8 +7690,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "The game's own order: commander, lieutenants and the player first, then by armour, profession and specialization, then by name.",
@@ -8073,8 +7810,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "A squad's roles are forgotten 30 seconds after leaving it. Roles from other squads stay.",
@@ -8082,8 +7818,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Clear All Roles",
@@ -8091,8 +7826,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "No player has a remembered role.",
@@ -8100,8 +7834,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Players with a role: %d",
@@ -8109,8 +7842,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Every remembered role is cleared, in every squad. This cannot be undone.",
@@ -8118,8 +7850,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Commander / lieutenant tag",
@@ -8343,8 +8074,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Open Hotbar Appearance",
@@ -8352,8 +8082,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Enable vote kick",
@@ -8369,8 +8098,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "BLOCKED PLAYERS",
@@ -8378,8 +8106,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Mark blocked players",
@@ -8387,8 +8114,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Marks a member whose account is on the block list.",
@@ -8396,8 +8122,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Move them to the top",
@@ -8405,8 +8130,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Icon",
@@ -8422,8 +8146,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Steady",
@@ -8431,8 +8154,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Pulsing",
@@ -8440,8 +8162,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Cell fill",
@@ -8449,8 +8170,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Pulse for",
@@ -8458,8 +8178,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Works only while the border or cell fill pulses.",
@@ -8467,8 +8186,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Counted from when they join, then the pulse holds steady. All the way right keeps it pulsing.",
@@ -8476,8 +8194,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Colour",
@@ -8485,8 +8202,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "The colour of the marks, the banner and the toast.",
@@ -8494,8 +8210,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "When one joins",
@@ -8503,8 +8218,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Shows in the Social Notices pop-up.",
@@ -8512,8 +8226,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Sound",
@@ -8521,8 +8234,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Banner",
@@ -8538,8 +8250,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Flash the frames",
@@ -8547,8 +8258,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "The party or squad frames ring for a few seconds.",
@@ -8556,8 +8266,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "FRIENDS",
@@ -8565,8 +8274,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Friends are the players on the Friends list of the game's Contacts window.",
@@ -8574,8 +8282,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Flash their cell",
@@ -8583,8 +8290,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Their cell in the party or squad frames rings for a few seconds.",
@@ -8592,8 +8298,7 @@
    "context": "",
    "section": "Layout Designer > Unit Frames",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "These need the Discordant addon, connected to Discord. Members are matched to the voice channel by account name.",
@@ -9225,8 +8930,7 @@
    "context": "",
    "section": "Layout Designer > Maps",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Needs role icons turned on in Squad Frames.",
@@ -9234,8 +8938,7 @@
    "context": "",
    "section": "Layout Designer > Maps",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Include squad members in other map copies",
@@ -9403,8 +9106,7 @@
    "context": "",
    "section": "Layout Designer > Maps",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Off, the compass rose, map links and zoom buttons jump straight to the new view.",
@@ -9412,8 +9114,7 @@
    "context": "",
    "section": "Layout Designer > Maps",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Close map after taking a waypoint",
@@ -9741,8 +9442,7 @@
    "context": "",
    "section": "Layout Designer > Maps",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "mapmeta.bar.fill",
@@ -9750,8 +9450,7 @@
    "context": "",
    "section": "Layout Designer > Maps",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "mapmeta.bar.frame",
@@ -9759,8 +9458,7 @@
    "context": "",
    "section": "Layout Designer > Maps",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Maps",
@@ -10680,8 +10378,7 @@
    "context": "",
    "section": "Layout Designer > Notifications",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Automatic",
@@ -10689,8 +10386,7 @@
    "context": "",
    "section": "Layout Designer > Notifications",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Fixed",
@@ -10706,8 +10402,7 @@
    "context": "",
    "section": "Layout Designer > Notifications",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "MOTION",
@@ -10763,8 +10458,7 @@
    "context": "",
    "section": "Layout Designer > Notifications",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Reward Tray",
@@ -10972,8 +10666,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Panel",
@@ -10981,8 +10674,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Disc",
@@ -10990,8 +10682,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Nothing",
@@ -10999,8 +10690,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Panel draws the bar's background and button frames, Disc a dark disc behind each icon. Nothing leaves the icons bare on the game world, as the game's own bar.",
@@ -11008,8 +10698,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Icon colour",
@@ -11017,8 +10706,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "White",
@@ -11026,8 +10714,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Custom",
@@ -11043,8 +10730,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Custom colour",
@@ -11052,8 +10738,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Automatic spacing",
@@ -11061,8 +10746,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Follows the icon size.",
@@ -11070,8 +10754,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Dim until hovered",
@@ -11079,8 +10762,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Rests at half brightness and lights up while the mouse is over the bar, like the game's own.",
@@ -11088,8 +10770,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "ICONS",
@@ -11097,8 +10778,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "All icons (sprite sheet)",
@@ -11106,8 +10786,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Tint with the icon colour",
@@ -11115,8 +10794,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Game Menu",
@@ -11124,8 +10802,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Contacts & LFG",
@@ -11133,8 +10810,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Hero",
@@ -11142,8 +10818,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Inventory",
@@ -11151,8 +10826,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Mail",
@@ -11160,8 +10834,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Guild",
@@ -11177,8 +10850,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Wizard's Vault",
@@ -11186,8 +10858,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Hall of Monuments",
@@ -11195,8 +10866,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Black Lion Trading Company",
@@ -11204,8 +10874,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Hover picture",
@@ -11213,8 +10882,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Tint with the hover colour",
@@ -11222,8 +10890,7 @@
    "context": "",
    "section": "Layout Designer > Menu Bar",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Interact Prompt",
@@ -11279,8 +10946,7 @@
    "context": "",
    "section": "Layout Designer > Conversation",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Fixed width",
@@ -11288,8 +10954,7 @@
    "context": "",
    "section": "Layout Designer > Conversation",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Off, the box is as wide as its font needs. On, it keeps the width below and the words wrap.",
@@ -11297,8 +10962,7 @@
    "context": "",
    "section": "Layout Designer > Conversation",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Width",
@@ -11322,8 +10986,7 @@
    "context": "",
    "section": "Layout Designer > Conversation",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Off, the speaker's portrait grows and shrinks with the font.",
@@ -11331,8 +10994,7 @@
    "context": "",
    "section": "Layout Designer > Conversation",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Portrait size",
@@ -11340,8 +11002,7 @@
    "context": "",
    "section": "Layout Designer > Conversation",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "PORTRAIT",
@@ -11381,8 +11042,7 @@
    "context": "",
    "section": "Layout Designer > Conversation",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Lets the frame picture spread past the portrait's edge. A ring with a thick rim usually needs some.",
@@ -11390,8 +11050,7 @@
    "context": "",
    "section": "Layout Designer > Conversation",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Portrait mask",
@@ -12031,8 +11690,7 @@
    "context": "",
    "section": "Bundle Rules",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "The bundle holds too many files.",
@@ -12152,8 +11810,7 @@
    "context": "",
    "section": "Bundle Rules",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "A sound in the bundle is longer than 5 seconds or larger than 1 MB.",
@@ -12161,8 +11818,7 @@
    "context": "",
    "section": "Bundle Rules",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "A sound this layout's rules play is not in the sounds folder.",
@@ -12170,8 +11826,7 @@
    "context": "",
    "section": "Bundle Rules",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "The zip could not be read. If it was still being copied, put it in the folder again.",
@@ -12523,8 +12178,7 @@
    "context": "",
    "section": "Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Click to place a flag here.",
@@ -12636,8 +12290,7 @@
    "context": "",
    "section": "Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": " each)",
@@ -12709,8 +12362,7 @@
    "context": "",
    "section": "Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Build storage cannot be read right now.",
@@ -12718,8 +12370,7 @@
    "context": "",
    "section": "Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "This build is for another profession.",
@@ -12727,8 +12378,7 @@
    "context": "",
    "section": "Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Build templates cannot be read right now.",
@@ -12736,8 +12386,7 @@
    "context": "",
    "section": "Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Player",
@@ -12769,8 +12418,7 @@
    "context": "",
    "section": "Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Confirm: Vote to Kick from Party?",
@@ -12922,8 +12570,7 @@
    "context": "",
    "section": "Chat Window",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Until the Game Closes",
@@ -12931,8 +12578,7 @@
    "context": "",
    "section": "Chat Window",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Always",
@@ -12940,8 +12586,7 @@
    "context": "",
    "section": "Chat Window",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Name",
@@ -12973,8 +12618,7 @@
    "context": "",
    "section": "Chat Window",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Game Messages",
@@ -13038,8 +12682,7 @@
    "context": "",
    "section": "Chat Window",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Send to",
@@ -13063,8 +12706,7 @@
    "context": "",
    "section": "Chat Window",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Close tab",
@@ -13072,8 +12714,7 @@
    "context": "",
    "section": "Chat Window",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "New tab",
@@ -13081,8 +12722,7 @@
    "context": "",
    "section": "Chat Window",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Delete this tab?",
@@ -13106,8 +12746,7 @@
    "context": "",
    "section": "Chat Window",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "rolls %d (%d-%d)",
@@ -13795,8 +13434,7 @@
    "context": "",
    "section": "Edit Menu",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Add Picture Here",
@@ -13972,8 +13610,7 @@
    "context": "",
    "section": "Edit Selection Rules",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Nothing else is under the pointer.",
@@ -14053,8 +13690,7 @@
    "context": "",
    "section": "Font Browser",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Serif",
@@ -14062,8 +13698,7 @@
    "context": "",
    "section": "Font Browser",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Display",
@@ -14071,8 +13706,7 @@
    "context": "",
    "section": "Font Browser",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Handwriting",
@@ -14080,8 +13714,7 @@
    "context": "",
    "section": "Font Browser",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Monospace",
@@ -14089,8 +13722,7 @@
    "context": "",
    "section": "Font Browser",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Welcome, traveller! Ãpfel, GrÃ¶Ãþ, cafÃ©, niÃ±o.",
@@ -14098,8 +13730,7 @@
    "context": "",
    "section": "Font Browser",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Previews are downloaded from the Google Fonts collection on GitHub.",
@@ -14107,8 +13738,7 @@
    "context": "",
    "section": "Font Browser",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Category",
@@ -14116,8 +13746,7 @@
    "context": "",
    "section": "Font Browser",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Sample text",
@@ -14125,8 +13754,7 @@
    "context": "",
    "section": "Font Browser",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Fonts shown:",
@@ -14134,8 +13762,7 @@
    "context": "",
    "section": "Font Browser",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "No fonts match the search.",
@@ -14143,8 +13770,7 @@
    "context": "",
    "section": "Font Browser",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "(in use)",
@@ -14152,8 +13778,7 @@
    "context": "",
    "section": "Font Browser",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Use This Font",
@@ -14161,8 +13786,7 @@
    "context": "",
    "section": "Font Browser",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Could not be downloaded.",
@@ -14170,8 +13794,7 @@
    "context": "",
    "section": "Font Browser",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Missing letters:",
@@ -14179,8 +13802,7 @@
    "context": "",
    "section": "Font Browser",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Tooltip background",
@@ -14188,8 +13810,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 1",
@@ -14197,8 +13818,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 2",
@@ -14206,8 +13826,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 3",
@@ -14215,8 +13834,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 4",
@@ -14224,8 +13842,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 5",
@@ -14233,8 +13850,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 6",
@@ -14242,8 +13858,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 7",
@@ -14251,8 +13866,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 8",
@@ -14260,8 +13874,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 9",
@@ -14269,8 +13882,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 10",
@@ -14278,8 +13890,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 11",
@@ -14287,8 +13898,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 12",
@@ -14296,8 +13906,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 13",
@@ -14305,8 +13914,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 14",
@@ -14314,8 +13922,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 15",
@@ -14323,8 +13930,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 16",
@@ -14332,8 +13938,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 17",
@@ -14341,8 +13946,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 18",
@@ -14350,8 +13954,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 19",
@@ -14359,8 +13962,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 20",
@@ -14368,8 +13970,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 21",
@@ -14377,8 +13978,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 22",
@@ -14386,8 +13986,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Painted background 23",
@@ -14395,8 +13994,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Title strip",
@@ -14404,8 +14002,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Title strip, light",
@@ -14413,8 +14010,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Title strip end",
@@ -14422,8 +14018,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Title strip end, light",
@@ -14431,8 +14026,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 1",
@@ -14440,8 +14034,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 2",
@@ -14449,8 +14042,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 3",
@@ -14458,8 +14050,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 4",
@@ -14467,8 +14058,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 5",
@@ -14476,8 +14066,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 6",
@@ -14485,8 +14074,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 7",
@@ -14494,8 +14082,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 8",
@@ -14503,8 +14090,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 9",
@@ -14512,8 +14098,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 10",
@@ -14521,8 +14106,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 11",
@@ -14530,8 +14114,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 12",
@@ -14539,8 +14122,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 13",
@@ -14548,8 +14130,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 14",
@@ -14557,8 +14138,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 15",
@@ -14566,8 +14146,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 16",
@@ -14575,8 +14154,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 17",
@@ -14584,8 +14162,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 18",
@@ -14593,8 +14170,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 19",
@@ -14602,8 +14178,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 20",
@@ -14611,8 +14186,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 21",
@@ -14620,8 +14194,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 22",
@@ -14629,8 +14202,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 23",
@@ -14638,8 +14210,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emblem 24",
@@ -14647,8 +14218,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Close button",
@@ -14656,8 +14226,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Close button, hover",
@@ -14665,8 +14234,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Resize corner",
@@ -14674,8 +14242,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Resize corner, hover",
@@ -14683,8 +14250,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Divider 1",
@@ -14692,8 +14258,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Divider 2",
@@ -14701,8 +14266,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Divider 3",
@@ -14710,8 +14274,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Divider 4",
@@ -14719,8 +14282,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Divider 5",
@@ -14728,8 +14290,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Divider 6",
@@ -14737,8 +14298,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Divider 7",
@@ -14746,8 +14306,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Divider 8",
@@ -14755,8 +14314,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Divider 9",
@@ -14764,8 +14322,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Divider 10",
@@ -14773,8 +14330,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Ragged edge 1",
@@ -14782,8 +14338,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Ragged edge 2",
@@ -14791,8 +14346,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Ragged edge 3",
@@ -14800,8 +14354,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Ragged edge 4",
@@ -14809,8 +14362,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Ragged edge 5",
@@ -14818,8 +14370,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Window corner",
@@ -14827,8 +14378,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 1",
@@ -14836,8 +14386,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 2",
@@ -14845,8 +14394,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 3",
@@ -14854,8 +14402,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 4",
@@ -14863,8 +14410,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 5",
@@ -14872,8 +14418,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 6",
@@ -14881,8 +14426,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 7",
@@ -14890,8 +14434,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 8",
@@ -14899,8 +14442,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 9",
@@ -14908,8 +14450,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 10",
@@ -14917,8 +14458,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 11",
@@ -14926,8 +14466,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 12",
@@ -14935,8 +14474,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 13",
@@ -14944,8 +14482,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 14",
@@ -14953,8 +14490,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 15",
@@ -14962,8 +14498,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 16",
@@ -14971,8 +14506,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 17",
@@ -14980,8 +14514,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 18",
@@ -14989,8 +14522,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 19",
@@ -14998,8 +14530,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 20",
@@ -15007,8 +14538,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 21",
@@ -15016,8 +14546,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 22",
@@ -15025,8 +14554,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 23",
@@ -15034,8 +14562,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 24",
@@ -15043,8 +14570,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 25",
@@ -15052,8 +14578,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 26",
@@ -15061,8 +14586,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 27",
@@ -15070,8 +14594,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 28",
@@ -15079,8 +14602,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 29",
@@ -15088,8 +14610,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 30",
@@ -15097,8 +14618,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Slot frame 31",
@@ -15106,8 +14626,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Bar texture",
@@ -15115,8 +14634,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Parchment 1",
@@ -15124,8 +14642,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Parchment 2",
@@ -15133,8 +14650,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Parchment 3",
@@ -15142,8 +14658,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Parchment 4",
@@ -15151,8 +14666,7 @@
    "context": "",
    "section": "Game Pictures",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Unlock the UI",
@@ -15192,8 +14706,7 @@
    "context": "",
    "section": "General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Blocked player has joined your squad - %s",
@@ -15201,8 +14714,7 @@
    "context": "",
    "section": "General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Blocked player has joined your party - %s",
@@ -15210,8 +14722,7 @@
    "context": "",
    "section": "General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Friend has joined your squad - %s",
@@ -15219,8 +14730,7 @@
    "context": "",
    "section": "General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Friend has joined your party - %s",
@@ -15228,8 +14738,7 @@
    "context": "",
    "section": "General",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Download Fonts",
@@ -15237,8 +14746,7 @@
    "context": "",
    "section": "Google Fonts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "This layout uses fonts that are not on this computer yet:",
@@ -15246,8 +14754,7 @@
    "context": "",
    "section": "Google Fonts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Pie UI can download them from the Google Fonts collection on GitHub. Until then, the default font is used.",
@@ -15255,8 +14762,7 @@
    "context": "",
    "section": "Google Fonts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Remember my choice",
@@ -15264,8 +14770,7 @@
    "context": "",
    "section": "Google Fonts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Use Default Font",
@@ -15273,8 +14778,7 @@
    "context": "",
    "section": "Google Fonts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "No leader",
@@ -15450,8 +14954,7 @@
    "context": "",
    "section": "Group Requests",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "This map does not allow joining a squad.",
@@ -15459,8 +14962,7 @@
    "context": "",
    "section": "Group Requests",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Native hotbar background",
@@ -15476,8 +14978,7 @@
    "context": "",
    "section": "Image Layers",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Picture|default name of a picture",
@@ -15805,8 +15306,7 @@
    "context": "",
    "section": "Layout Elements",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Health & Vitals",
@@ -15830,8 +15330,7 @@
    "context": "",
    "section": "Layout Elements",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Cast Bar",
@@ -16047,8 +15546,7 @@
    "context": "",
    "section": "Layout Elements",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Loot Cascade",
@@ -16568,8 +16066,7 @@
    "context": "",
    "section": "Mastery",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "No key is bound to this mastery skill in game, so clicking cannot use it.",
@@ -16657,8 +16154,7 @@
    "context": "",
    "section": "Messenger",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "No conversations yet.",
@@ -16698,8 +16194,7 @@
    "context": "",
    "section": "Messenger",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Invite to Party",
@@ -16731,8 +16226,7 @@
    "context": "",
    "section": "Messenger",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Delete Conversation",
@@ -16756,8 +16250,7 @@
    "context": "",
    "section": "Messenger",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Moves this character's messages into the conversation named above. Later whispers from the character go there too.",
@@ -16765,8 +16258,7 @@
    "context": "",
    "section": "Messenger",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Deletes the conversation and its saved history. This cannot be undone.",
@@ -16774,8 +16266,7 @@
    "context": "",
    "section": "Messenger",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Select a conversation, or wait for a whisper.",
@@ -16783,8 +16274,7 @@
    "context": "",
    "section": "Messenger",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "You",
@@ -16800,8 +16290,7 @@
    "context": "",
    "section": "Messenger",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Message not delivered.",
@@ -16809,8 +16298,7 @@
    "context": "",
    "section": "Messenger",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Sending",
@@ -16818,8 +16306,7 @@
    "context": "",
    "section": "Messenger",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Send",
@@ -16835,8 +16322,7 @@
    "context": "",
    "section": "Messenger",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Type a message first.",
@@ -16844,8 +16330,7 @@
    "context": "",
    "section": "Messenger",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "In another instance",
@@ -16861,8 +16346,7 @@
    "context": "",
    "section": "Minimap",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Role: %s",
@@ -16966,8 +16450,7 @@
    "context": "",
    "section": "Minimap",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Mentor %s",
@@ -17015,8 +16498,7 @@
    "context": "",
    "section": "Mount",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Click to mount it, right-click to make it your selected mount.",
@@ -17024,8 +16506,7 @@
    "context": "",
    "section": "Mount",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Dismount - no key is bound to Mount/Dismount in game, so clicking cannot dismount.",
@@ -17209,8 +16690,7 @@
    "context": "",
    "section": "Novelty",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Click to choose a novelty for this category",
@@ -17226,8 +16706,7 @@
    "context": "",
    "section": "Novelty",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Right-click: choose a different novelty",
@@ -17683,8 +17162,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Casting",
@@ -17708,8 +17186,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Mounted",
@@ -17789,8 +17266,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Time of day",
@@ -17814,8 +17290,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Commander tag on the map",
@@ -17887,8 +17362,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Dodge segment changed",
@@ -17896,8 +17370,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Level up",
@@ -17905,8 +17378,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Target defeated",
@@ -17914,8 +17386,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Target breakbar broken",
@@ -17923,8 +17394,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Reward tray item added",
@@ -17932,8 +17402,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Guildmate nearby",
@@ -17941,8 +17410,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Contact joined my group",
@@ -17950,8 +17418,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Vote kick started",
@@ -17959,8 +17426,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Picture hovered",
@@ -17968,8 +17434,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Picture clicked",
@@ -17977,8 +17442,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Picture near the mouse",
@@ -17986,8 +17450,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Element hovered",
@@ -17995,8 +17458,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Element near the mouse",
@@ -18004,8 +17466,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Movement",
@@ -18045,8 +17506,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Full map open",
@@ -18070,8 +17530,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Veteran",
@@ -18111,8 +17570,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Veteran or higher",
@@ -18120,8 +17578,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Elite or higher",
@@ -18129,8 +17586,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Champion or higher",
@@ -18138,8 +17594,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Normal",
@@ -18147,8 +17602,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Veteran or lower",
@@ -18156,8 +17610,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Elite or lower",
@@ -18165,8 +17618,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Champion or lower",
@@ -18174,8 +17626,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Veteran only",
@@ -18183,8 +17634,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Elite only",
@@ -18192,8 +17642,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Champion only",
@@ -18201,8 +17650,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Whisper",
@@ -18282,8 +17730,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "A blocked player joins my group",
@@ -18291,8 +17738,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Rises to",
@@ -18300,8 +17746,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Falls below",
@@ -18309,8 +17754,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Any segment",
@@ -18318,8 +17762,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Segment %d|a dodge segment of the endurance bar, counted from its start",
@@ -18327,8 +17770,7 @@
    "context": "a dodge segment of the endurance bar, counted from its start",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Emptied",
@@ -18336,8 +17778,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Filled",
@@ -18345,8 +17786,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Character level",
@@ -18354,8 +17794,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Main|the main profession resource",
@@ -18395,8 +17834,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Any specialization",
@@ -18404,8 +17842,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Choose a picture",
@@ -18413,8 +17850,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Choose an element",
@@ -18422,8 +17858,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Within",
@@ -18431,8 +17866,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Hold for",
@@ -18448,8 +17882,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "For a while",
@@ -18457,8 +17890,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "On its own|a switch picture in no set",
@@ -18466,8 +17898,7 @@
    "context": "a switch picture in no set",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Set %d|a set of switch pictures, only one on at a time",
@@ -18475,8 +17906,7 @@
    "context": "a set of switch pictures, only one on at a time",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Switching one picture of a set on switches the others in that set off.",
@@ -18484,8 +17914,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "No keybind",
@@ -18493,8 +17922,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Keybind: Picture switch %d",
@@ -18502,8 +17930,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Set the key itself in the Nexus keybinds, under Pie UI.",
@@ -18511,8 +17938,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "The extra resource a few specializations have, drawn beside the main one.",
@@ -18584,8 +18010,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Clicking the picture switches this on and off. Clicks on it no longer reach the game.",
@@ -18593,8 +18018,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Clicks on the picture no longer reach the game.",
@@ -18602,8 +18026,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "This needs Map Meta switched on in Settings. Until then, this never holds.",
@@ -18611,8 +18034,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Choose an element. Until then, this never holds.",
@@ -18620,8 +18042,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "This character has no second resource, so this never holds.",
@@ -18733,8 +18154,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Plays when the rule starts to hold. Sounds go in addons/PieUI/tim/sounds; a bundle brings its own.",
@@ -18742,8 +18162,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "When it fires again",
@@ -18751,8 +18170,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Every time",
@@ -18760,8 +18178,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Not while playing",
@@ -18769,8 +18186,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Once",
@@ -18778,8 +18194,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Plays again at each new moment while the rule holds, for short sounds, or waits until the rule stops holding.",
@@ -18787,8 +18202,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Volume",
@@ -18796,8 +18210,7 @@
    "context": "",
    "section": "Rules Editor",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Unknown element",
@@ -19037,8 +18450,7 @@
    "context": "",
    "section": "Settings > Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Error",
@@ -19278,8 +18690,7 @@
    "context": "",
    "section": "Settings > Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Set Out of combat to 0 to hide the chat while idle. Unlock the UI (General) to drag and resize it.",
@@ -19535,8 +18946,7 @@
    "context": "",
    "section": "Settings > Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Show channel tags",
@@ -19544,8 +18954,7 @@
    "context": "",
    "section": "Settings > Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Puts [S], [M], [P] and the like before each line. Guild lines keep their tag.",
@@ -19553,8 +18962,7 @@
    "context": "",
    "section": "Settings > Chat",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "TRACKED WORDS",
@@ -19650,8 +19058,7 @@
    "context": "",
    "section": "Settings > Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Combine repeated game messages",
@@ -19659,8 +19066,7 @@
    "context": "",
    "section": "Settings > Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "The same game message within 10 seconds becomes one line with a count. Chat from players is never combined.",
@@ -19668,8 +19074,7 @@
    "context": "",
    "section": "Settings > Chat",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Hidden messages",
@@ -19677,8 +19082,7 @@
    "context": "",
    "section": "Settings > Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "None. Right-click a game message in chat to hide it.",
@@ -19686,8 +19090,7 @@
    "context": "",
    "section": "Settings > Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Show Again",
@@ -19695,8 +19098,7 @@
    "context": "",
    "section": "Settings > Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Hidden until the game closes",
@@ -19704,8 +19106,7 @@
    "context": "",
    "section": "Settings > Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "PARTY / SQUAD",
@@ -19881,8 +19282,7 @@
    "context": "",
    "section": "Settings > Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Sets every channel to the game's own chat colours.",
@@ -19890,8 +19290,7 @@
    "context": "",
    "section": "Settings > Chat",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Every channel colour changes to the game's own. This cannot be undone.",
@@ -19899,8 +19298,7 @@
    "context": "",
    "section": "Settings > Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "LINK COLOURS",
@@ -19908,8 +19306,7 @@
    "context": "",
    "section": "Settings > Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Set waypoint link colour",
@@ -19917,8 +19314,7 @@
    "context": "",
    "section": "Settings > Chat",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Off, waypoint and point of interest links use the game's gold.",
@@ -19926,8 +19322,7 @@
    "context": "",
    "section": "Settings > Chat",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Chat Skin",
@@ -20055,8 +19450,7 @@
    "context": "",
    "section": "Settings > Messenger",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "FLOATING ICON",
@@ -20080,8 +19474,7 @@
    "context": "",
    "section": "Settings > Messenger",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "messenger.icon.picture",
@@ -20089,8 +19482,7 @@
    "context": "",
    "section": "Settings > Messenger",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Tint with the flash colour",
@@ -20098,8 +19490,7 @@
    "context": "",
    "section": "Settings > Messenger",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "The Rules tab can make the floating icon move, for example bounce while a whisper is unread. The button in the chat window stays still.",
@@ -20107,8 +19498,7 @@
    "context": "",
    "section": "Settings > Messenger",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Handle whispers in the Messenger",
@@ -20116,8 +19506,7 @@
    "context": "",
    "section": "Settings > Messenger",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Shows incoming and outgoing whispers in the Messenger instead of the chat window.",
@@ -20125,8 +19514,7 @@
    "context": "",
    "section": "Settings > Messenger",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Click the icon to open the Messenger. It flashes and shows a badge on unread whispers.",
@@ -20190,8 +19578,7 @@
    "context": "",
    "section": "Settings > Messenger",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Deletes every Messenger conversation and its saved history. This cannot be undone.",
@@ -20199,8 +19586,7 @@
    "context": "",
    "section": "Settings > Messenger",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Instant",
@@ -20464,8 +19850,7 @@
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "No settings match that search.",
@@ -20481,8 +19866,7 @@
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "buff buffs boon condition condi aura duration|search keyword",
@@ -20514,8 +19898,7 @@
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Copy from",
@@ -20539,8 +19922,7 @@
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Shows this fill level while this tab is open, so a look can be checked without earning experience.",
@@ -20572,8 +19954,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "The game never shows this effect.",
@@ -20597,8 +19978,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Copy Rules To...",
@@ -20606,8 +19986,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "own buttons split separate one click chair instrument tonic toy|search keyword",
@@ -20615,8 +19994,7 @@
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "own buttons split separate one click raptor griffon skyscale|search keyword",
@@ -20624,8 +20002,7 @@
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "own buttons split separate one click skiff fishing waypoint|search keyword",
@@ -20633,8 +20010,7 @@
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Make My Own Theme",
@@ -20674,8 +20050,7 @@
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "IN SETTINGS",
@@ -20683,8 +20058,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "IN THE LAYOUT DESIGNER",
@@ -20692,8 +20066,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "chill chilled cooldown slow|search keyword",
@@ -20709,8 +20082,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "alacrity cooldown fast|search keyword",
@@ -20742,8 +20114,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "forget remember reset roles tags|search keyword",
@@ -20751,8 +20122,7 @@
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "voice speaking talking muted deafened discordant nickname|search keyword",
@@ -20768,8 +20138,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "This picture is not in the game's files any more.",
@@ -20777,8 +20146,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "No themes made or installed yet.",
@@ -20794,8 +20162,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "image picture png jpg art frame background overlay controller custom artwork pictures images in front behind order stack z-order depth|search keyword",
@@ -20803,8 +20170,7 @@
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Delete Theme",
@@ -20844,8 +20210,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "This picture is larger than 512 x 512 pixels. Make it smaller in an image editor.",
@@ -20861,8 +20226,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "rotate turn mirror|search keyword",
@@ -20934,8 +20298,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "This fill map cannot be used, so the picture fills from left to right.",
@@ -20967,8 +20330,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "PREVIEW",
@@ -21032,8 +20394,7 @@
    "context": "slider unit: minutes. Translate only the 'min'",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "malice shadow force charge detach|search keyword",
@@ -21041,8 +20402,7 @@
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "initiative life force virtue attunement adrenaline|search keyword",
@@ -21058,8 +20418,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Out-of-range underline thickness",
@@ -21139,8 +20498,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Off, the underline is red.",
@@ -21172,8 +20530,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "google typeface|search keyword",
@@ -21181,8 +20538,7 @@
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "language scale theme keybind hotkey colour color hotbar slot bar corner radius rounded square circle shape|search keyword",
@@ -21246,8 +20602,7 @@
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "icon picture sprite sheet hover game menu contacts hero inventory mail guild wvw pvp wizard vault hall monuments black lion trading|search keyword",
@@ -21255,8 +20610,7 @@
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "typeface text size ttf|search keyword",
@@ -21272,8 +20626,7 @@
    "context": "search keyword",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Cooldown numbers while skills recharge slower than normal. Off, the game's own cyan.",
@@ -21521,8 +20874,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Drawn under the fill, so an empty part still shows. Without one, a faint copy of the picture can stand in.",
@@ -21610,8 +20962,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "This element's look is in Settings.",
@@ -21715,8 +21066,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Colours the picture; white leaves it as it is. A white picture takes the exact colour, so one shape can be reused in many colours.",
@@ -21732,8 +21082,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Needle picture",
@@ -22109,8 +21458,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Glide",
@@ -22158,8 +21506,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Grow right",
@@ -22207,8 +21554,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Tile size",
@@ -22232,8 +21578,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Scroll",
@@ -22281,8 +21626,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "NEEDLE",
@@ -22322,8 +21666,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Pinned opacity",
@@ -22371,8 +21714,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Add brightens what is under the picture, for light and glows. Over covers it as usual.",
@@ -22388,8 +21730,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Cells in order: 0 to 9, then the colon, then an unlit 8. The clock picks the cell for each digit.",
@@ -22397,8 +21738,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Original Size",
@@ -22430,8 +21770,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Also set by dragging the tray's corner when the UI is unlocked.",
@@ -22503,8 +21842,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Cell 1 for hostile targets, 2 for indifferent, 3 for friendly or neutral, 4 for objects. The same four as the target colours.",
@@ -22512,8 +21850,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "One cell",
@@ -22569,8 +21906,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Sprite sheet",
@@ -22714,8 +22050,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Arc",
@@ -22731,8 +22066,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Longest wait",
@@ -22740,8 +22074,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Needle",
@@ -22757,8 +22090,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Cells",
@@ -22798,8 +22130,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "The button's background, disc, icon and overlay take the shape of this picture's solid area. Its colours are not shown.",
@@ -23191,8 +22522,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "NUMBERS",
@@ -23208,8 +22538,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Unlock the UI to drag a number to any spot on its part. It moves with the part.",
@@ -23233,8 +22562,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Number size",
@@ -23250,8 +22578,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "PLAYBACK",
@@ -23259,8 +22586,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Panel mask",
@@ -23276,8 +22602,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Fills the strip with this colour, under the background picture if there is one. Its opacity sets how strong it is.",
@@ -23293,8 +22618,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Strip mask",
@@ -23310,8 +22634,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": true,
-   "budget": 160,
-   "new": true
+   "budget": 160
   },
   {
    "key": "Set corner rounding",
@@ -23327,8 +22650,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Off, it has its usual corners. A frame picture keeps its own.",
@@ -23344,8 +22666,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Corner rounding",
@@ -23361,8 +22682,7 @@
    "context": "",
    "section": "Settings > shared labels",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Set content padding",
@@ -24162,8 +23482,7 @@
    "context": "",
    "section": "Social Notices",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Blocked player has joined your party",
@@ -24171,8 +23490,7 @@
    "context": "",
    "section": "Social Notices",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Friend has joined your squad",
@@ -24180,8 +23498,7 @@
    "context": "",
    "section": "Social Notices",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Friend has joined your party",
@@ -24189,8 +23506,7 @@
    "context": "",
    "section": "Social Notices",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Place novelty buttons freely",
@@ -24198,8 +23514,7 @@
    "context": "",
    "section": "Split Buttons",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Place mastery buttons freely",
@@ -24207,8 +23522,7 @@
    "context": "",
    "section": "Split Buttons",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Place mount buttons freely",
@@ -24216,8 +23530,7 @@
    "context": "",
    "section": "Split Buttons",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Place Novelty Buttons Freely",
@@ -24225,8 +23538,7 @@
    "context": "",
    "section": "Split Buttons",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Place Mastery Buttons Freely",
@@ -24234,8 +23546,7 @@
    "context": "",
    "section": "Split Buttons",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Place Mount Buttons Freely",
@@ -24243,8 +23554,7 @@
    "context": "",
    "section": "Split Buttons",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Sub %d",
@@ -24420,8 +23730,7 @@
    "context": "",
    "section": "Squad Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "On the block list: %s",
@@ -24429,8 +23738,7 @@
    "context": "",
    "section": "Squad Frames",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Contact: %s",
@@ -24622,8 +23930,7 @@
    "context": "",
    "section": "Squad Toolbox",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "No target",
@@ -24631,8 +23938,7 @@
    "context": "",
    "section": "Target Draw",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Target Health",
@@ -24648,8 +23954,7 @@
    "context": "",
    "section": "Target Parts",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Defiance",
@@ -25281,8 +24586,7 @@
    "context": "",
    "section": "User Themes",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "This theme no longer exists.",
@@ -25354,8 +24658,7 @@
    "context": "vote kick prompt. {target} is drawn as the player's name block: keep the marker",
    "section": "Vote Kick Dialog",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "{voter} wants to kick {target}|vote kick prompt. {voter} and {target} are drawn as the players' name blocks: keep both markers, in any order",
@@ -25363,8 +24666,7 @@
    "context": "vote kick prompt. {voter} and {target} are drawn as the players' name blocks: keep both markers, in any order",
    "section": "Vote Kick Dialog",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Yes",
@@ -25516,8 +24818,7 @@
    "context": "",
    "section": "World Map",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Place name",
@@ -25525,8 +24826,7 @@
    "context": "",
    "section": "World Map",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Not discovered.",
@@ -25534,8 +24834,7 @@
    "context": "",
    "section": "World Map",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Still reading place names.",
@@ -25543,8 +24842,7 @@
    "context": "",
    "section": "World Map",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "No places match.",
@@ -25552,8 +24850,7 @@
    "context": "",
    "section": "World Map",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Showing %d of %d.",
@@ -25561,8 +24858,7 @@
    "context": "",
    "section": "World Map",
    "tooltip": false,
-   "budget": 0,
-   "new": true
+   "budget": 0
   },
   {
    "key": "Favourite Destinations",

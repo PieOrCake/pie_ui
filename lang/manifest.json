@@ -2,19 +2,19 @@
   "de": {
     "credit": "iXTelumZ",
     "sha": "d3c48a9faf6efb59",
-    "total": 3112,
+    "total": 3115,
     "translated": 2384,
     "updated": "2026-11-27"
   },
   "fr": {
     "credit": "Yueh",
     "sha": "fc05b89453c9c2ac",
-    "total": 3112,
+    "total": 3115,
     "translated": 3100,
     "updated": "2026-12-19"
   },
   "template": {
-    "sha": "82d8d971f66769a7",
-    "updated": "2026-12-19"
+    "sha": "8901ab7dccae17de",
+    "updated": "2026-12-20"
   }
 }
