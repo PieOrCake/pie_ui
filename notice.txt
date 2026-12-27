@@ -18,9 +18,9 @@
 #     id: 2026-08-24-example
 #     text: We are aware of a problem with X and are working on it.
 
-id: 1.0.0.0-share1
-max-version: 1.0.0.5
-text: Are you enjoying Pie UI?
-text: Please, tell your friends about it!
+id: 1.3.1.0-1
+max-version: 1.3.1.0
+text: New "Straya" bundle in the library.
+text: Beware - everything in Australia is trying to kill you.
 # text: to have a new release soon.
 # link: https://discord.gg/9Z2N4Vukf
